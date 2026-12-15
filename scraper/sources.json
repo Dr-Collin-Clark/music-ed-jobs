@@ -167,6 +167,10 @@
    "url": "https://flmusiced.org/FLmusicApps/JobBank/"
   },
   {
+   "name": "Washoe County School District job board (Reno, Nevada)",
+   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845"
+  },
+  {
    "name": "NAfME Career Center (national)",
    "url": "https://careers.nafme.org/jobs/"
   },
@@ -249,13 +253,6 @@
    "scraper": "winocular",
    "url": "https://jobs1.boiseschools.org/winocular/jobs/Jobpost.exe",
    "public_url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe"
-  },
-  {
-   "state": "NV",
-   "name": "Washoe County School District",
-   "scraper": "powerschool_ats",
-   "host": "washoe.atenterprise.powerschool.com",
-   "company_id": "00004845"
   },
   {
    "state": "ID",
