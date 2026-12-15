@@ -1,4 +1,4 @@
-# Mountain West Music Education Jobs
+# Dr. Clark's Music Education Job Board
 
 A job board that checks school districts in Utah, Nevada, New Mexico, Colorado, Wyoming
 and Idaho every day for music, band, choir, orchestra and jazz openings.
