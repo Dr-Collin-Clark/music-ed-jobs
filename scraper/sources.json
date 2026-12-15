@@ -262,6 +262,12 @@
    "name": "West Ada School District",
    "scraper": "redrover",
    "org": "wasd"
+  },
+  {
+   "state": "NM",
+   "name": "Albuquerque Public Schools",
+   "scraper": "wspace",
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe"
   }
  ]
 }

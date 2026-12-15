@@ -510,6 +510,9 @@ def scrape_powerschool_ats(source, session):
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             rows = [r for r in soup.select("tr") if r.select_one("a[href*=JOB_ID]")]
+            if not rows and not start and not total:
+                title_tag = clean(soup.title.get_text()) if soup.title else ""
+                raise RuntimeError(f"HTTP {resp.status_code}, {len(resp.text)} bytes, page title '{title_tag[:80]}'")
             for row in rows:
                 total += 1
                 cells = [clean(td.get_text(" ")) for td in row.find_all("td")]
@@ -539,10 +542,9 @@ def scrape_powerschool_ats(source, session):
     return jobs, total
 
 
-REDROVER_RE = re.compile(
-    r'"__typename":"SimpleJobPosting","id":"(\d+)","externalId":"[^"]*","name":"((?:[^"\\]|\\.)*)"'
-    r'.*?"category":\{[^}]*"name":"([^"]*)"\}.*?"location":(?:null|\{[^}]*"name":"([^"]*)"\})'
-    r'.*?"activePublicOnDateUtc":(?:null|"([^"]*)")', re.S)
+def _field(chunk, pattern):
+    m = re.search(pattern, chunk)
+    return m.group(1) if m else ""
 
 
 def scrape_redrover(source, session):
@@ -552,11 +554,16 @@ def scrape_redrover(source, session):
     resp.raise_for_status()
     text = resp.text.replace('\\\\\\"', "'").replace('\\"', '"')
     jobs, seen = [], set()
-    for job_id, name, category, location, posted in REDROVER_RE.findall(text):
-        if job_id in seen:
+    for chunk in text.split('"__typename":"SimpleJobPosting"')[1:]:
+        job_id = _field(chunk, r'^,"id":"(\d+)"')
+        name = _field(chunk, r'"name":"([^"]*)"')
+        if not job_id or job_id in seen:
             continue
         seen.add(job_id)
-        title = clean(json.loads(f'"{name}"'))
+        category = _field(chunk, r'"category":\{[^}]*?"name":"([^"]*)"')
+        location = _field(chunk, r'"location":\{[^}]*?"name":"([^"]*)"')
+        posted = _field(chunk, r'"activePublicOnDateUtc":"([^"]*)"')
+        title = clean(name)
         if not is_music_job(title, category):
             continue
         jobs.append({
@@ -575,13 +582,42 @@ def scrape_redrover(source, session):
     return jobs, len(seen)
 
 
+def scrape_wspace(source, session):
+    """WinOcular WorkSpace job list (e.g. Albuquerque Public Schools)."""
+    url = source["url"]
+    resp = session.get(url, params={"Action": "wsJobsMain"}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    rows = [r for r in soup.select("tr") if r.select_one("a[href*=ViewJobPosting]") and not r.find("table")]
+    jobs = []
+    for row in rows:
+        cells = [clean(td.get_text(" ")) for td in row.find_all("td")]
+        _, category, job_type, title, number, year, posted, closing, location = (cells + [""] * 9)[:9]
+        if not is_music_job(title):
+            continue
+        jobs.append({
+            "id": f"wspace:{source['name']}:{number}",
+            "title": title.title() if title.isupper() else title,
+            "district": source["name"],
+            "state": source["state"],
+            "location": location.split(":", 1)[-1].title(),
+            "position_type": " / ".join(x for x in [category, job_type.title(), year] if x),
+            "date_posted": parse_date(posted),
+            "closing_date": closing,
+            "description": f"Posting number {number}" if number else "",
+            "keywords": matched_keywords(title),
+            "url": f"{url}?Action=wsJobsMain",
+        })
+    return jobs, len(rows)
+
+
 # Each source in sources.json names its scraper; districts default to AppliTrack.
 SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea,
             "schoolspring": scrape_schoolspring, "taleo": scrape_taleo,
             "canyons": scrape_canyons, "davis": scrape_davis,
             "oracle": scrape_oracle, "winocular": scrape_winocular,
             "powerschool_ats": scrape_powerschool_ats,
-            "redrover": scrape_redrover}
+            "redrover": scrape_redrover, "wspace": scrape_wspace}
 
 
 def load_previous():
