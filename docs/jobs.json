@@ -1,0 +1,67 @@
+{
+ "updated": "2026-12-15T23:30+00:00",
+ "jobs": [
+  {
+   "id": "s1",
+   "title": ".5 Music Teacher - External Applicants only - ONE YEAR ONLY",
+   "district": "Granite School District",
+   "state": "UT",
+   "location": "",
+   "position_type": "Secondary Teaching/Fine Arts Teacher - Choir",
+   "date_posted": "2026-12-10",
+   "closing_date": "Open until filled",
+   "description": "Sample entry for previewing the page. The first daily run replaces this list with live postings.",
+   "keywords": [
+    "choir",
+    "music"
+   ],
+   "url": "https://www.applitrack.com/graniteschools/onlineapp/JobPostings/view.asp?all=1&embed=1",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "s2",
+   "title": "Granger High School - .5 FTE - Choral Music Teacher (One Year Only)",
+   "district": "Granite School District",
+   "state": "UT",
+   "location": "Granger High School",
+   "position_type": "Secondary Teaching/Fine Arts Teacher - Choir",
+   "date_posted": "2026-12-01",
+   "closing_date": "",
+   "description": "Sample entry for previewing the page.",
+   "keywords": [
+    "choral",
+    "choir",
+    "music"
+   ],
+   "url": "https://www.applitrack.com/graniteschools/onlineapp/JobPostings/view.asp?all=1&embed=1",
+   "first_seen": "2026-12-01"
+  }
+ ],
+ "other_boards": [
+  {
+   "name": "TMEA Job Services (Texas)",
+   "url": "https://www.tmea.org/jobs/"
+  },
+  {
+   "name": "Colorado Bandmasters Association job postings",
+   "url": "https://www.coloradobandmasters.org/job-postings"
+  },
+  {
+   "name": "Colorado statewide educator job boards (CDE)",
+   "url": "https://ed.cde.state.co.us/educatortalent/coloradoteachingjobs"
+  },
+  {
+   "name": "Teach Utah (USBE)",
+   "url": "https://schools.utah.gov/teachutah/"
+  },
+  {
+   "name": "Idaho State Dept. of Education job openings",
+   "url": "https://sde.idaho.gov/job-openings"
+  },
+  {
+   "name": "SchoolSpring music teacher jobs",
+   "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
+  }
+ ],
+ "sources": []
+}

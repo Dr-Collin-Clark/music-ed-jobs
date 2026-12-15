@@ -1,0 +1,291 @@
+"""Daily music-education job scraper.
+
+Reads scraper/sources.json, checks every district's job postings, keeps the
+ones whose title or position type mentions a music keyword, and writes
+docs/jobs.json for the website. Remembers when each job was first seen so
+the site can mark new postings.
+"""
+
+import json
+import re
+import sys
+import time
+from datetime import date, datetime, timezone
+from pathlib import Path
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+SOURCES = ROOT / "scraper" / "sources.json"
+OUTPUT = ROOT / "docs" / "jobs.json"
+
+KEYWORDS = [
+    "music", "musical", "band", "bands", "choir", "choirs", "choral", "chorus",
+    "orchestra", "orchestral", "orchestras", "jazz", "mariachi", "vocal music",
+    "strings", "guitar", "piano", "percussion",
+]
+KEYWORD_RE = re.compile(r"\b(" + "|".join(re.escape(k) for k in KEYWORDS) + r")\b", re.I)
+# Titles that match a keyword but are not music teaching jobs.
+EXCLUDE_RE = re.compile(r"\b(broadband|wristband|band\s*width|rubber band|band-aid|husband)\b", re.I)
+
+HEADERS = {
+    "User-Agent": "MusicEdJobBoard/1.0 (daily check for music teaching jobs)",
+}
+TIMEOUT = 40
+DESCRIPTION_CHARS = 280
+
+
+def clean(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
+def is_music_job(*fields):
+    text = " ".join(f for f in fields if f)
+    return bool(KEYWORD_RE.search(text)) and not EXCLUDE_RE.search(text)
+
+
+def matched_keywords(*fields):
+    text = " ".join(f for f in fields if f)
+    return sorted({m.lower() for m in KEYWORD_RE.findall(text)})
+
+
+def parse_date(value):
+    for fmt in ("%m/%d/%Y", "%m/%d/%y"):
+        try:
+            return datetime.strptime(value.strip(), fmt).date().isoformat()
+        except (ValueError, AttributeError):
+            pass
+    return None
+
+
+def scrape_applitrack(district, session):
+    """Parse an AppliTrack (Frontline) 'all openings' page."""
+    slug = district["slug"]
+    base = f"https://www.applitrack.com/{slug}/onlineapp/JobPostings/view.asp"
+    resp = session.get(base, params={"all": "1", "embed": "1"}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+
+    postings = soup.select("ul.postingsList")
+    jobs = []
+    for post in postings:
+        title_cell = post.select_one("table.title td#wrapword") or post.select_one("table.title td")
+        title = clean(title_cell.get_text(" ")) if title_cell else ""
+        job_id_match = re.search(r"JobID:\s*(\d+)", post.get_text(" "))
+        if not job_id_match:
+            continue
+        job_id = job_id_match.group(1)
+
+        fields = {}
+        for li in post.select("li"):
+            label = li.select_one("span.label")
+            if not label:
+                continue
+            key = clean(label.get_text()).rstrip(":").strip().lower()
+            value = clean(" ".join(s.get_text(" ") for s in li.select("span.normal")))
+            fields[key] = value
+
+        desc_el = post.select_one(f"#DescriptionText{job_id}_") or post.select_one("[id^=DescriptionText]")
+        description = clean(desc_el.get_text(" ")) if desc_el else ""
+
+        position_type = fields.get("position type", "").replace("/ ", "/")
+        if not is_music_job(title, position_type):
+            continue
+
+        if len(description) > DESCRIPTION_CHARS:
+            description = description[:DESCRIPTION_CHARS].rsplit(" ", 1)[0] + "…"
+
+        jobs.append({
+            "id": f"applitrack:{slug}:{job_id}",
+            "title": title.title() if title.isupper() else title,
+            "district": district["name"],
+            "state": district["state"],
+            "location": fields.get("location", ""),
+            "position_type": position_type.strip("/"),
+            "date_posted": parse_date(fields.get("date posted", "")),
+            "closing_date": fields.get("closing date", ""),
+            "description": description,
+            "keywords": matched_keywords(title, position_type),
+            "url": f"{base}?all=1&AppliTrackJobId={job_id}&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+        })
+    return jobs, len(postings)
+
+
+TMEA_URL = "https://www.tmea.org/jobs/search/"
+
+
+def scrape_tmea(_source, session):
+    """TMEA (Texas) job vacancy list. Every posting is a music job."""
+    jobs, skip, total = [], 0, None
+    while True:
+        data = {"submit": "Search", "Position": "*"} if skip else {
+            "Academic_Level": "", "Academic_Level_Exact": "Yes", "Position": "",
+            "ISD_School": "", "City": "", "Region": "", "submit": "Search"}
+        if skip:
+            data["skip"] = str(skip)
+        resp = session.post(TMEA_URL, data=data, timeout=TIMEOUT)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        m = re.search(r"Displaying records \d+ through (\d+) of (\d+)", soup.get_text(" "))
+        total = int(m.group(2)) if m else 0
+        for box in soup.select("div.jobbox"):
+            title = clean(box.find("h2").get_text()) if box.find("h2") else ""
+            fields = {}
+            for p in box.select("p"):
+                strong = p.find("strong")
+                if strong:
+                    key = clean(strong.get_text()).rstrip(":").lower()
+                    fields[key] = clean(p.get_text(" ").replace(strong.get_text(), "", 1)).lstrip(": ")
+            link = box.select_one("a.viewjob")
+            url = link["href"] if link else TMEA_URL
+            jid = re.search(r"jid=(\d+)", url)
+            level = fields.get("academic level", "")
+            if "college" in level.lower() or "community" in level.lower():
+                continue  # keep the board about K-12 school jobs
+            jobs.append({
+                "id": f"tmea:{jid.group(1) if jid else url}",
+                "title": title,
+                "district": fields.get("isd / school", ""),
+                "state": "TX",
+                "location": fields.get("city", ""),
+                "position_type": level,
+                "date_posted": parse_date(fields.get("posted", "")),
+                "closing_date": "",
+                "description": f"{title} ({level})" if level else "",
+                "keywords": matched_keywords(title) or ["music"],
+                "url": url,
+                "source": "TMEA job board",
+            })
+        if not m or int(m.group(1)) >= total:
+            break
+        skip = int(m.group(1))
+        time.sleep(1)
+    return jobs, total
+
+
+FMEA_URL = "https://flmusiced.org/FLmusicApps/JobBank/"
+FMEA_DUTIES = {"1": "Band", "2": "Chorus", "3": "Orchestra", "4": "Guitar",
+               "5": "General Music", "7": "Percussion", "8": "Other"}
+
+
+def scrape_fmea(_source, session):
+    """FMEA (Florida) Music Education Job Bank, searched once per job duty."""
+    page = session.get(FMEA_URL, timeout=TIMEOUT)
+    page.raise_for_status()
+    soup = BeautifulSoup(page.text, "html.parser")
+    hidden = {i["name"]: i.get("value", "") for i in soup.select("input[type=hidden]") if i.get("name")}
+    jobs, seen = [], set()
+    for duty_id, duty in FMEA_DUTIES.items():
+        data = dict(hidden)
+        data.update({
+            "ctl00$ContentPlaceHolder1$ddlJobType": duty_id,
+            "ctl00$ContentPlaceHolder1$ddlGradeLevels": "all",
+            "ctl00$ContentPlaceHolder1$ddlCounty": "all",
+            "ctl00$ContentPlaceHolder1$btnSearch": "Search Jobs",
+        })
+        resp = session.post(FMEA_URL, data=data, timeout=TIMEOUT)
+        resp.raise_for_status()
+        result = BeautifulSoup(resp.text, "html.parser")
+        for card in result.select("#ctl00_ContentPlaceHolder1_GridView1 div.rounded-xl, #ctl00_ContentPlaceHolder1_GridView1 td > div"):
+            title_el = card.select_one("span[id$=_Label1]")
+            if not title_el:
+                continue
+            title = clean(title_el.get_text())
+            school = clean((card.select_one("span[id$=_Label2]") or title_el).get_text())
+            county_el = card.select_one("a[id$=_hlCountyName]")
+            county = clean(county_el.get_text()).title() if county_el else ""
+            submitted = clean((card.select_one("span[id$=_Label3]") or title_el).get_text()).replace("Submitted", "").strip()
+            fields = {}
+            for label in card.select("label"):
+                nxt = label.find_next_sibling()
+                fields[clean(label.get_text()).rstrip(":").lower()] = clean(nxt.get_text(" ")) if nxt else ""
+            key = (title, school, submitted)
+            if key in seen:
+                continue
+            seen.add(key)
+            web = card.select_one("a[id$=_hlWebPage], a[href^=http]:not([id$=_hlCountyName])")
+            grades = fields.get("grade levels", "")
+            if grades.lower() in ("college", "university"):
+                continue
+            jobs.append({
+                "id": "fmea:" + re.sub(r"\W+", "-", "-".join(key)).lower()[:120],
+                "title": title,
+                "district": school,
+                "state": "FL",
+                "location": county,
+                "position_type": f"{duty} / {grades}".strip(" /"),
+                "date_posted": parse_date(submitted),
+                "closing_date": "",
+                "description": ", ".join(x for x in [fields.get("primary job", duty), grades and f"grades: {grades}", fields.get("salary") and f"salary: {fields['salary']}"] if x),
+                "keywords": matched_keywords(title, duty) or ["music"],
+                "url": web["href"] if web and "google.com/search" not in web["href"] else FMEA_URL,
+                "source": "FMEA Job Bank",
+            })
+        time.sleep(1)
+    return jobs, len(jobs)
+
+
+# Each source in sources.json names its scraper; districts default to AppliTrack.
+SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea}
+
+
+def load_previous():
+    if OUTPUT.exists():
+        try:
+            data = json.loads(OUTPUT.read_text())
+            return {j["id"]: j for j in data.get("jobs", [])}
+        except (json.JSONDecodeError, KeyError):
+            pass
+    return {}
+
+
+def main():
+    sources = json.loads(SOURCES.read_text())
+    previous = load_previous()
+    today = date.today().isoformat()
+
+    session = requests.Session()
+    session.headers.update(HEADERS)
+
+    all_jobs, report = [], []
+    to_check = [(d, "applitrack") for d in sources.get("applitrack", [])]
+    to_check += [(b, b["scraper"]) for b in sources.get("music_boards", [])]
+    for district, kind in to_check:
+        scraper = SCRAPERS[kind]
+        try:
+            jobs, total = scraper(district, session)
+            status = "ok" if total else "no postings found (check the link)"
+            report.append({"district": district["name"], "state": district["state"],
+                           "postings": total, "music": len(jobs), "status": status})
+            all_jobs.extend(jobs)
+        except Exception as exc:  # keep going if one district fails
+            report.append({"district": district["name"], "state": district["state"],
+                           "postings": 0, "music": 0, "status": f"error: {exc}"})
+        time.sleep(1)  # be polite to district servers
+
+    for job in all_jobs:
+        job["first_seen"] = previous.get(job["id"], {}).get("first_seen", today)
+
+    all_jobs.sort(key=lambda j: (j["date_posted"] or j["first_seen"]), reverse=True)
+
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT.write_text(json.dumps({
+        "updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "jobs": all_jobs,
+        "other_boards": sources.get("other_boards", []),
+        "sources": report,
+    }, indent=1))
+
+    failed = [r for r in report if r["status"] != "ok"]
+    print(f"{len(all_jobs)} music jobs from {len(report)} districts; {len(failed)} districts had problems.")
+    for r in failed:
+        print(f"  - {r['state']} {r['district']}: {r['status']}")
+
+    # Fail the run (GitHub emails the owner) only if most districts broke.
+    if report and len(failed) > len(report) / 2:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,210 @@
+{
+ "_comment": "Sources checked each day. 'applitrack' districts need only the slug from applitrack.com/<slug>/onlineapp. 'music_boards' are music-only job boards scraped in full. 'other_boards' are shown as links.",
+ "applitrack": [
+  {
+   "state": "UT",
+   "name": "Alpine School District",
+   "slug": "alpineschools"
+  },
+  {
+   "state": "UT",
+   "name": "Granite School District",
+   "slug": "graniteschools"
+  },
+  {
+   "state": "UT",
+   "name": "Jordan School District",
+   "slug": "jordandistrict"
+  },
+  {
+   "state": "UT",
+   "name": "Iron County School District",
+   "slug": "irondistrict"
+  },
+  {
+   "state": "UT",
+   "name": "Tooele County School District",
+   "slug": "tooele"
+  },
+  {
+   "state": "UT",
+   "name": "Uintah School District",
+   "slug": "uintah"
+  },
+  {
+   "state": "UT",
+   "name": "Grand County School District",
+   "slug": "grandschools"
+  },
+  {
+   "state": "NV",
+   "name": "Douglas County School District",
+   "slug": "dcsd"
+  },
+  {
+   "state": "NV",
+   "name": "Nye County School District",
+   "slug": "nye"
+  },
+  {
+   "state": "CO",
+   "name": "Falcon School District 49",
+   "slug": "d49"
+  },
+  {
+   "state": "CO",
+   "name": "Greeley-Evans School District 6",
+   "slug": "greeley"
+  },
+  {
+   "state": "CO",
+   "name": "Roaring Fork School District",
+   "slug": "rfsd"
+  },
+  {
+   "state": "CO",
+   "name": "Mapleton Public Schools",
+   "slug": "mapleton"
+  },
+  {
+   "state": "CO",
+   "name": "Moffat County School District",
+   "slug": "moffat"
+  },
+  {
+   "state": "CO",
+   "name": "Pueblo School District 70",
+   "slug": "pueblo"
+  },
+  {
+   "state": "CO",
+   "name": "Thompson School District",
+   "slug": "thompson"
+  },
+  {
+   "state": "CO",
+   "name": "Steamboat Springs School District",
+   "slug": "sssd"
+  },
+  {
+   "state": "CO",
+   "name": "27J Schools",
+   "slug": "brighton"
+  },
+  {
+   "state": "CO",
+   "name": "Garfield County School District 16",
+   "slug": "garco"
+  },
+  {
+   "state": "ID",
+   "name": "Bonneville Joint School District 93",
+   "slug": "bonneville"
+  },
+  {
+   "state": "ID",
+   "name": "Lakeland Joint School District 272",
+   "slug": "lakeland272"
+  },
+  {
+   "state": "ID",
+   "name": "West Bonner County School District",
+   "slug": "westbonner"
+  },
+  {
+   "state": "ID",
+   "name": "Idaho Falls School District 91",
+   "slug": "d91"
+  },
+  {
+   "state": "NM",
+   "name": "Carlsbad Municipal Schools",
+   "slug": "ccsdnm"
+  },
+  {
+   "state": "WY",
+   "name": "Uinta County School District 1",
+   "slug": "uinta"
+  },
+  {
+   "state": "WY",
+   "name": "Sweetwater County School District 1",
+   "slug": "sweetwater"
+  },
+  {
+   "state": "WY",
+   "name": "Sheridan County School District 1",
+   "slug": "sheridanwy"
+  },
+  {
+   "state": "WY",
+   "name": "Fremont County School District 1",
+   "slug": "fremontwy"
+  },
+  {
+   "state": "WY",
+   "name": "Big Horn County School District 2",
+   "slug": "bgh2"
+  },
+  {
+   "state": "WY",
+   "name": "Park County School District 1",
+   "slug": "park1"
+  },
+  {
+   "state": "WY",
+   "name": "Park County School District 6",
+   "slug": "park6"
+  }
+ ],
+ "other_boards": [
+  {
+   "name": "TMEA Job Vacancy Search (Texas)",
+   "url": "https://www.tmea.org/jobs/search/"
+  },
+  {
+   "name": "FMEA Music Education Job Bank (Florida)",
+   "url": "https://flmusiced.org/FLmusicApps/JobBank/"
+  },
+  {
+   "name": "NAfME Career Center (national)",
+   "url": "https://careers.nafme.org/jobs/"
+  },
+  {
+   "name": "Teach Music Job Bank (national)",
+   "url": "https://jobs.teachmusic.org/"
+  },
+  {
+   "name": "Colorado Bandmasters Association job postings",
+   "url": "https://www.coloradobandmasters.org/job-postings"
+  },
+  {
+   "name": "Colorado statewide educator job boards (CDE)",
+   "url": "https://ed.cde.state.co.us/educatortalent/coloradoteachingjobs"
+  },
+  {
+   "name": "Teach Utah (USBE)",
+   "url": "https://schools.utah.gov/teachutah/"
+  },
+  {
+   "name": "Idaho State Dept. of Education job openings",
+   "url": "https://sde.idaho.gov/job-openings"
+  },
+  {
+   "name": "SchoolSpring music teacher jobs",
+   "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
+  }
+ ],
+ "music_boards": [
+  {
+   "state": "TX",
+   "name": "TMEA Job Vacancy Board (Texas)",
+   "scraper": "tmea"
+  },
+  {
+   "state": "FL",
+   "name": "FMEA Music Education Job Bank (Florida)",
+   "scraper": "fmea"
+  }
+ ]
+}

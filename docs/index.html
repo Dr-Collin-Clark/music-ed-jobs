@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mountain West Music Education Jobs</title>
+<meta name="description" content="K-12 music, band, choir, orchestra and jazz teaching jobs in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho, updated daily.">
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5f6670;
+    --line: #e2ded5; --accent: #8a2be2; --accent-soft: #f1e8fb; --new: #0a7d4f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1e2125; --ink: #ecebe8; --muted: #a2a8b0;
+            --line: #2e3238; --accent: #b98cf0; --accent-soft: #2a2236; --new: #4cc38a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 40px 20px 24px; max-width: 960px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.3rem); letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 20px 60px; }
+  .controls { position: sticky; top: 0; background: var(--bg); padding: 12px 0; z-index: 2;
+              display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-bottom: 1px solid var(--line); }
+  .controls input[type=search] { flex: 1 1 220px; padding: 9px 12px; border: 1px solid var(--line);
+              border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
+  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
+          padding: 6px 12px; font: inherit; font-size: .9rem; cursor: pointer; }
+  .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  select { padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; }
+  .count { color: var(--muted); font-size: .95rem; margin: 16px 0 8px; }
+  .job { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 12px 0; }
+  .job h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .job h2 a { color: var(--ink); text-decoration: none; }
+  .job h2 a:hover { text-decoration: underline; }
+  .meta { color: var(--muted); font-size: .92rem; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .desc { margin: 8px 0 0; font-size: .95rem; }
+  .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 2px 8px; font-size: .8rem; font-weight: 600; }
+  .badge-new { background: var(--new); color: #fff; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; margin-left: 6px; vertical-align: 2px; }
+  .apply { display: inline-block; margin-top: 10px; color: var(--accent); font-weight: 600; text-decoration: none; }
+  section.extra { margin-top: 40px; }
+  section.extra h2 { font-size: 1.15rem; }
+  section.extra ul { padding-left: 20px; }
+  section.extra a { color: var(--accent); }
+  details { margin-top: 24px; color: var(--muted); font-size: .9rem; }
+  details table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+  details td, details th { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); }
+  .empty { padding: 30px; text-align: center; color: var(--muted); }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mountain West Music Education Jobs</h1>
+  <p class="sub">K-12 music, band, choir, orchestra and jazz openings from school districts in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho. Also includes the TMEA (Texas) and FMEA (Florida) music job boards. Checked automatically every day.</p>
+  <p class="sub" id="updated"></p>
+</header>
+<main>
+  <div class="controls" role="search">
+    <input type="search" id="q" placeholder="Search title, district or city…" aria-label="Search jobs">
+    <div id="states"></div>
+    <select id="sort" aria-label="Sort">
+      <option value="posted">Newest posted</option>
+      <option value="seen">Newest found</option>
+      <option value="state">State, then district</option>
+    </select>
+  </div>
+  <p class="count" id="count"></p>
+  <div id="jobs"></div>
+
+  <section class="extra">
+    <h2>More music education job boards</h2>
+    <ul id="boards"></ul>
+  </section>
+
+  <details>
+    <summary>Districts and job boards checked</summary>
+    <table id="sources"><thead><tr><th>State</th><th>Source</th><th>Openings</th><th>Music</th><th>Status</th></tr></thead><tbody></tbody></table>
+  </details>
+</main>
+<footer>Always confirm details on the district's own posting before applying.</footer>
+
+<script>
+const STATES = ["All", "UT", "NV", "NM", "CO", "WY", "ID", "TX", "FL"];
+const NEW_DAYS = 7;
+let data = { jobs: [] }, activeState = "All";
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const fmt = iso => iso ? new Date(iso + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "";
+const isNew = j => (Date.now() - new Date(j.first_seen + "T00:00:00")) / 864e5 <= NEW_DAYS;
+
+function renderStates() {
+  const box = document.getElementById("states");
+  box.innerHTML = STATES.map(s => `<button class="chip" aria-pressed="${s === activeState}" data-s="${s}">${s}</button>`).join(" ");
+  box.querySelectorAll("button").forEach(b => b.onclick = () => { activeState = b.dataset.s; renderStates(); render(); });
+}
+
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const sort = document.getElementById("sort").value;
+  let jobs = data.jobs.filter(j =>
+    (activeState === "All" || j.state === activeState) &&
+    (!q || [j.title, j.district, j.location, j.position_type, j.description].join(" ").toLowerCase().includes(q)));
+  const key = { posted: j => j.date_posted || j.first_seen, seen: j => j.first_seen };
+  if (sort === "state") jobs.sort((a, b) => (a.state + a.district).localeCompare(b.state + b.district));
+  else jobs.sort((a, b) => key[sort](b).localeCompare(key[sort](a)));
+
+  document.getElementById("count").textContent = `${jobs.length} opening${jobs.length === 1 ? "" : "s"}`;
+  document.getElementById("jobs").innerHTML = jobs.length ? jobs.map(j => `
+    <article class="job">
+      <h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="badge-new">NEW</span>' : ""}</h2>
+      <div class="meta">
+        <span><strong>${esc(j.district)}</strong>, ${esc(j.state)}</span>
+        ${j.source ? `<span>via ${esc(j.source)}</span>` : ""}
+        ${j.location ? `<span>${esc(j.location)}</span>` : ""}
+        ${j.date_posted ? `<span>Posted ${fmt(j.date_posted)}</span>` : ""}
+        ${j.closing_date ? `<span>Closes: ${esc(j.closing_date.toLowerCase())}</span>` : ""}
+      </div>
+      ${j.description ? `<p class="desc">${esc(j.description)}</p>` : ""}
+      <div class="tags">${(j.keywords || []).map(k => `<span class="tag">${esc(k)}</span>`).join("")}</div>
+      <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">View posting →</a>
+    </article>`).join("") : `<div class="empty">No openings match right now. Try another state or check back tomorrow.</div>`;
+}
+
+fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  data = d;
+  const when = new Date(d.updated);
+  document.getElementById("updated").textContent = `Last updated ${when.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}`;
+  document.getElementById("boards").innerHTML = (d.other_boards || []).map(b => `<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></li>`).join("");
+  document.querySelector("#sources tbody").innerHTML = (d.sources || []).map(s =>
+    `<tr><td>${esc(s.state)}</td><td>${esc(s.district)}</td><td>${s.postings}</td><td>${s.music}</td><td>${esc(s.status)}</td></tr>`).join("");
+  renderStates(); render();
+}).catch(() => { document.getElementById("jobs").innerHTML = '<div class="empty">Could not load the job list.</div>'; });
+
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("sort").addEventListener("change", render);
+</script>
+</body>
+</html>
