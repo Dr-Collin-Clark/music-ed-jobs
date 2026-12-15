@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:39+00:00",
+ "updated": "2026-12-15T23:46+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -696,6 +696,40 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36594",
    "source": "TMEA job board",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "taleo:ccsd.taleo.net:433986",
+   "title": "2026-2027 Orchestra/Strings Teacher HS (Half-Time) - Moapa Valley HS",
+   "district": "Clark County School District",
+   "state": "NV",
+   "location": "2400 St. Joseph Street, Overton 89040",
+   "position_type": "",
+   "date_posted": "2026-11-13",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "orchestra",
+    "strings"
+   ],
+   "url": "https://ccsd.taleo.net/careersection/2/jobdetail.ftl?job=26000142&lang=en",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "taleo:ccsd.taleo.net:448814",
+   "title": "2026-2027 Orchestra/Strings Teacher HS - Sierra Vista HS",
+   "district": "Clark County School District",
+   "state": "NV",
+   "location": "8100 West Robindale Road, Las Vegas 89113",
+   "position_type": "",
+   "date_posted": "2026-11-13",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "orchestra",
+    "strings"
+   ],
+   "url": "https://ccsd.taleo.net/careersection/2/jobdetail.ftl?job=260003E0&lang=en",
    "first_seen": "2026-12-15"
   },
   {
@@ -1667,6 +1701,27 @@
    "district": "Park County School District 6",
    "state": "WY",
    "postings": 10,
+   "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Clark County School District",
+   "state": "NV",
+   "postings": 214,
+   "music": 2,
+   "status": "ok"
+  },
+  {
+   "district": "Canyons School District",
+   "state": "UT",
+   "postings": 26,
+   "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Davis School District",
+   "state": "UT",
+   "postings": 90,
    "music": 0,
    "status": "ok"
   },
