@@ -205,6 +205,11 @@
    "state": "FL",
    "name": "FMEA Music Education Job Bank (Florida)",
    "scraper": "fmea"
+  },
+  {
+   "state": "All",
+   "name": "SchoolSpring search (UT, NV, NM, CO, WY, ID)",
+   "scraper": "schoolspring"
   }
  ]
 }

@@ -6,6 +6,7 @@ docs/jobs.json for the website. Remembers when each job was first seen so
 the site can mark new postings.
 """
 
+import html
 import json
 import re
 import sys
@@ -38,6 +39,10 @@ DESCRIPTION_CHARS = 280
 
 def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
+
+
+def html_unescape(text):
+    return clean(html.unescape(text or ""))
 
 
 def is_music_job(*fields):
@@ -226,8 +231,75 @@ def scrape_fmea(_source, session):
     return jobs, len(jobs)
 
 
+SS_API = "https://api.schoolspring.com/api/Jobs"
+SS_HEADERS = {"Origin": "https://www.schoolspring.com", "Referer": "https://www.schoolspring.com/",
+              "Accept": "application/json"}
+SS_STATES = {"UT": "Utah", "NV": "Nevada", "NM": "New Mexico", "CO": "Colorado",
+             "WY": "Wyoming", "ID": "Idaho"}
+SS_KEYWORDS = ["music", "band", "choir", "choral", "orchestra", "jazz", "mariachi", "strings"]
+SS_MAX_AGE_DAYS = 240  # SchoolSpring keeps some very old postings; skip those
+
+
+def scrape_schoolspring(source, session):
+    """SchoolSpring/PowerSchool national job search, one search per keyword and state."""
+    found = {}
+    searched = 0
+    for code, state in SS_STATES.items():
+        for kw in SS_KEYWORDS:
+            params = {"domainName": "", "keyword": kw, "location": state, "category": "",
+                      "gradelevel": "", "jobtype": "", "organization": "", "swLat": "", "swLon": "",
+                      "neLat": "", "neLon": "", "page": 1, "size": 100, "sortDateAscending": "false"}
+            resp = session.get(f"{SS_API}/GetPagedJobsWithSearch", params=params,
+                               headers=SS_HEADERS, timeout=TIMEOUT)
+            resp.raise_for_status()
+            for job in (resp.json().get("value") or {}).get("jobsList") or []:
+                searched += 1
+                loc = html_unescape(job.get("location", ""))
+                if not loc.lower().endswith(state.lower()):
+                    continue
+                title = html_unescape(job.get("title", ""))
+                if not is_music_job(title):
+                    continue
+                shown = (job.get("displayDate") or "")[:10]
+                if shown and (date.today() - date.fromisoformat(shown)).days > SS_MAX_AGE_DAYS:
+                    continue
+                found[job["jobId"]] = (code, title, html_unescape(job.get("employer", "")), loc, shown)
+            time.sleep(0.5)
+
+    jobs = []
+    for job_id, (code, title, employer, loc, shown) in found.items():
+        info, description, deadline = {}, "", ""
+        try:
+            detail = session.get(f"{SS_API}/{job_id}", params={"domainName": ""},
+                                 headers=SS_HEADERS, timeout=TIMEOUT).json()
+            info = (detail.get("value") or {}).get("jobInfo") or {}
+            description = clean(BeautifulSoup(info.get("jobDescription") or "", "html.parser").get_text(" "))
+            deadline = (info.get("applicationDeadline") or "")[:10]
+            time.sleep(0.5)
+        except Exception:
+            pass
+        if len(description) > DESCRIPTION_CHARS:
+            description = description[:DESCRIPTION_CHARS].rsplit(" ", 1)[0] + "…"
+        jobs.append({
+            "id": f"schoolspring:{job_id}",
+            "title": title,
+            "district": employer,
+            "state": code,
+            "location": loc.rsplit(",", 1)[0].strip().title(),
+            "position_type": "",
+            "date_posted": shown or None,
+            "closing_date": deadline,
+            "description": description,
+            "keywords": matched_keywords(title),
+            "url": info.get("infoURL") or f"https://www.schoolspring.com/jobs?jobid={job_id}",
+            "source": "SchoolSpring",
+        })
+    return jobs, searched
+
+
 # Each source in sources.json names its scraper; districts default to AppliTrack.
-SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea}
+SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea,
+            "schoolspring": scrape_schoolspring}
 
 
 def load_previous():
