@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:46+00:00",
+ "updated": "2026-12-15T23:52+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -529,6 +529,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "oracle:CX_1001:84611",
+   "title": "Teacher, Secondary (High) - Orchestra, 6Th-12Th Grade",
+   "district": "Denver Public Schools",
+   "state": "CO",
+   "location": "Denver, CO",
+   "position_type": "",
+   "date_posted": "2026-11-19",
+   "closing_date": "",
+   "description": "A High School Teacher provides standards-based instruction in their subject area, supports students\u2019 academic growth, and creates an engaging classroom environment that prepares students for college, career, and life.",
+   "keywords": [
+    "orchestra"
+   ],
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/job/84611",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "tmea:36598",
    "title": "Private Instructor, Woodwinds",
    "district": "Richardson ISD/Lake Highlands Learning Community",
@@ -747,6 +763,38 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36590",
    "source": "TMEA job board",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "winocular:Boise School District:MUS-2728SY",
+   "title": "Music Teacher Hiring Pool",
+   "district": "Boise School District",
+   "state": "ID",
+   "location": "Various Sites",
+   "position_type": "Posting MUS-2728SY",
+   "date_posted": "2026-11-12",
+   "closing_date": "Open",
+   "description": "",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "oracle:CX_1001:84456",
+   "title": "Teacher, Long Term Substitute, Music, Kindergarten-5Th Grade, Temporary",
+   "district": "Denver Public Schools",
+   "state": "CO",
+   "location": "Denver, CO",
+   "position_type": "",
+   "date_posted": "2026-11-10",
+   "closing_date": "",
+   "description": "A Long-Term Substitute is responsible for teaching appropriate grade level standard-based curriculum to students, following school/district approved curriculum while the classroom teacher is absent for an extended period of time.",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/job/84456",
    "first_seen": "2026-12-15"
   },
   {
@@ -1328,6 +1376,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "oracle:CX_1001:83555",
+   "title": "Mariachi Tutor- Hourly, 3Rd-8Th Grade, Temporary",
+   "district": "Denver Public Schools",
+   "state": "CO",
+   "location": "Denver, CO",
+   "position_type": "",
+   "date_posted": "2026-09-10",
+   "closing_date": "",
+   "description": "Provides academic support and guidance to students, tailoring instruction to meet individual needs and learning styles. Offers feedback and encouragement to boost students' confidence and academic performance. MARIACHI ( NO PRIOR MARIACHI EXPERIENCE IS NEEDED, MUSIC WILL BE\u2026",
+   "keywords": [
+    "mariachi"
+   ],
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/job/83555",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "schoolspring:5913547",
    "title": "Mariachi Band Teacher - EVHS",
    "district": "Espanola Valley High School",
@@ -1394,6 +1458,23 @@
    ],
    "url": "https://deming.tedk12.com/hire/ViewJob.aspx?JobID=9049",
    "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "oracle:CX_1001:82148",
+   "title": "Artist, Guest Iii - Band, Orchestra, Theater",
+   "district": "Denver Public Schools",
+   "state": "CO",
+   "location": "Denver, CO",
+   "position_type": "",
+   "date_posted": "2026-06-09",
+   "closing_date": "",
+   "description": "Provides students with specialized instruction in order to master a specific art form. (There are 11 Art majors.) Helps support students to achieve their Arts Endorsed Diploma. Highest level $40/hr- Band, Orchestra, Theatre",
+   "keywords": [
+    "band",
+    "orchestra"
+   ],
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/job/82148",
    "first_seen": "2026-12-15"
   },
   {
@@ -1484,6 +1565,10 @@
   {
    "name": "SchoolSpring music teacher jobs",
    "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
+  },
+  {
+   "name": "Jeffco Public Schools job search (Colorado)",
+   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3"
   }
  ],
  "sources": [
@@ -1722,6 +1807,34 @@
    "district": "Davis School District",
    "state": "UT",
    "postings": 90,
+   "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Denver Public Schools",
+   "state": "CO",
+   "postings": 7,
+   "music": 4,
+   "status": "ok"
+  },
+  {
+   "district": "Boise School District",
+   "state": "ID",
+   "postings": 70,
+   "music": 1,
+   "status": "ok"
+  },
+  {
+   "district": "Washoe County School District",
+   "state": "NV",
+   "postings": 0,
+   "music": 0,
+   "status": "no postings found (check the link)"
+  },
+  {
+   "district": "West Ada School District",
+   "state": "ID",
+   "postings": 13,
    "music": 0,
    "status": "ok"
   },
