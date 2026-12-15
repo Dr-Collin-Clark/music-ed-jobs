@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:52+00:00",
+ "updated": "2026-12-15T23:57+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -461,6 +461,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "wspace:Albuquerque Public Schools:00065602",
+   "title": "Manager: Musical Instrument Repair Shop",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Fine Arts",
+   "position_type": "District Support / Department Based / 2025-2026",
+   "date_posted": "2026-11-30",
+   "closing_date": "01/03/2027 04:00 PM",
+   "description": "Posting number 00065602",
+   "keywords": [
+    "musical"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "tmea:36602",
    "title": "Choir Director, Head",
    "district": "Spring ISD/Twin Creeks MS",
@@ -782,6 +798,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "wspace:Albuquerque Public Schools:00070819",
+   "title": "Middle School Choir Director - 0.4Fte",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Lyndon B. Johnson Ms",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-11-12",
+   "closing_date": "",
+   "description": "Posting number 00070819",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "oracle:CX_1001:84456",
    "title": "Teacher, Long Term Substitute, Music, Kindergarten-5Th Grade, Temporary",
    "district": "Denver Public Schools",
@@ -965,6 +997,22 @@
    ],
    "url": "https://apply.dadeschools.net/job/Miami-MUSIC-%28K-12%29-TEACHER-FL-33109/1351034000/",
    "source": "FMEA Job Bank",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "wspace:Albuquerque Public Schools:00070703",
+   "title": "Itinerant Elementary Music Teacher - 26/27Sy (San Antonito)",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Fine Arts",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-10-26",
+   "closing_date": "",
+   "description": "Posting number 00070703",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "first_seen": "2026-12-15"
   },
   {
@@ -1829,13 +1877,20 @@
    "state": "NV",
    "postings": 0,
    "music": 0,
-   "status": "no postings found (check the link)"
+   "status": "error: HTTP 200, 31204 bytes, page title 'Unsupported Browser'"
   },
   {
    "district": "West Ada School District",
    "state": "ID",
-   "postings": 13,
+   "postings": 183,
    "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "postings": 319,
+   "music": 3,
    "status": "ok"
   },
   {
