@@ -193,6 +193,10 @@
   {
    "name": "SchoolSpring music teacher jobs",
    "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
+  },
+  {
+   "name": "Jeffco Public Schools job search (Colorado)",
+   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3"
   }
  ],
  "music_boards": [
@@ -230,6 +234,34 @@
    "state": "UT",
    "name": "Davis School District",
    "scraper": "davis"
+  },
+  {
+   "state": "CO",
+   "name": "Denver Public Schools",
+   "scraper": "oracle",
+   "api_host": "esgj.fa.us2.oraclecloud.com",
+   "site": "CX_1001",
+   "site_url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001"
+  },
+  {
+   "state": "ID",
+   "name": "Boise School District",
+   "scraper": "winocular",
+   "url": "https://jobs1.boiseschools.org/winocular/jobs/Jobpost.exe",
+   "public_url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe"
+  },
+  {
+   "state": "NV",
+   "name": "Washoe County School District",
+   "scraper": "powerschool_ats",
+   "host": "washoe.atenterprise.powerschool.com",
+   "company_id": "00004845"
+  },
+  {
+   "state": "ID",
+   "name": "West Ada School District",
+   "scraper": "redrover",
+   "org": "wasd"
   }
  ]
 }

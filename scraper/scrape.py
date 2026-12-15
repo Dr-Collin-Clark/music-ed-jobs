@@ -419,10 +419,169 @@ def scrape_davis(source, session):
     return jobs, total
 
 
+ORACLE_KEYWORDS = ["music", "band", "choir", "choral", "orchestra", "jazz", "mariachi"]
+
+
+def scrape_oracle(source, session):
+    """Oracle Recruiting Cloud candidate site (e.g. Denver Public Schools)."""
+    api = f"https://{source['api_host']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+    found, searched = {}, 0
+    for kw in ORACLE_KEYWORDS:
+        finder = (f"findReqs;siteNumber={source['site']},facetsList=NONE,limit=100,offset=0,"
+                  f'keyword="{kw}",sortBy=POSTING_DATES_DESC')
+        resp = session.get(api, params={"onlyData": "true", "expand": "requisitionList",
+                                        "finder": finder}, timeout=TIMEOUT)
+        resp.raise_for_status()
+        for item in resp.json().get("items") or []:
+            for req in item.get("requisitionList") or []:
+                searched += 1
+                title = clean(req.get("Title"))
+                if is_music_job(title):
+                    found[req["Id"]] = req
+        time.sleep(1)
+    jobs = []
+    for job_id, req in found.items():
+        title = clean(req.get("Title"))
+        desc = clean(req.get("ShortDescriptionStr"))
+        if len(desc) > DESCRIPTION_CHARS:
+            desc = desc[:DESCRIPTION_CHARS].rsplit(" ", 1)[0] + "…"
+        jobs.append({
+            "id": f"oracle:{source['site']}:{job_id}",
+            "title": title.title() if title.isupper() else title,
+            "district": source["name"],
+            "state": source["state"],
+            "location": clean(req.get("PrimaryLocation")).replace(", United States", ""),
+            "position_type": "",
+            "date_posted": (req.get("PostedDate") or "")[:10] or None,
+            "closing_date": "",
+            "description": desc,
+            "keywords": matched_keywords(title),
+            "url": f"{source['site_url'].rstrip('/')}/job/{job_id}",
+        })
+    return jobs, searched or 1
+
+
+def scrape_winocular(source, session):
+    """WinOcular job posting site (e.g. Boise School District)."""
+    url = source["url"]
+    jobs, total = [], 0
+    for category in source.get("categories", ["1", "2", "3", "4", "5", "6"]):
+        data = {"Action": "page3", "JobCategory": category, "JobType": "ALL", "Type": "Postings",
+                "ini": "jobs", "jobsearch": "", "Session": "", "DisplayPage": "Page1"}
+        resp = session.post(url, data=data, timeout=TIMEOUT)
+        resp.raise_for_status()
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for row in soup.select("tr"):
+            if not row.select_one("a[href*=OnClickJobID]"):
+                continue
+            total += 1
+            cells = [clean(td.get_text(" ")) for td in row.find_all("td")]
+            title, status, number, posted, closing, location = (cells + [""] * 6)[:6]
+            if not is_music_job(title):
+                continue
+            jobs.append({
+                "id": f"winocular:{source['name']}:{number}",
+                "title": title,
+                "district": source["name"],
+                "state": source["state"],
+                "location": location,
+                "position_type": f"Posting {number}" if number else "",
+                "date_posted": parse_date(posted),
+                "closing_date": closing or status.title(),
+                "description": "",
+                "keywords": matched_keywords(title),
+                "url": source.get("public_url", url),
+            })
+        time.sleep(1)
+    return jobs, total
+
+
+def scrape_powerschool_ats(source, session):
+    """PowerSchool Applicant Tracking Enterprise job board (e.g. Washoe County)."""
+    base = f"https://{source['host']}/ats/"
+    jobs, total = [], 0
+    for app_type in source.get("applicant_types", ["00000001"]):
+        start = 0
+        while True:
+            params = {"APPLICANT_TYPE_ID": app_type, "COMPANY_ID": source["company_id"]}
+            if start:
+                params["start_index"] = start
+            resp = session.get(base + "job_board", params=params, timeout=TIMEOUT)
+            resp.raise_for_status()
+            soup = BeautifulSoup(resp.text, "html.parser")
+            rows = [r for r in soup.select("tr") if r.select_one("a[href*=JOB_ID]")]
+            for row in rows:
+                total += 1
+                cells = [clean(td.get_text(" ")) for td in row.find_all("td")]
+                _, _, kind, number, title, location, opened, closing = (cells + [""] * 8)[:8]
+                if not is_music_job(title):
+                    continue
+                href = row.select_one("a[href*=JOB_ID]")["href"]
+                job_id = re.search(r"JOB_ID=(\d+)", href)
+                jobs.append({
+                    "id": f"psats:{source['host']}:{job_id.group(1) if job_id else number}",
+                    "title": title,
+                    "district": source["name"],
+                    "state": source["state"],
+                    "location": location,
+                    "position_type": kind,
+                    "date_posted": parse_date(opened),
+                    "closing_date": closing,
+                    "description": "",
+                    "keywords": matched_keywords(title),
+                    "url": base + f"job_board_form?op=view&JOB_ID={job_id.group(1)}&COMPANY_ID={source['company_id']}" if job_id else resp.url,
+                })
+            next_link = soup.find("a", href=re.compile(rf"start_index={start + len(rows)}\b"))
+            if not rows or not next_link:
+                break
+            start += len(rows)
+            time.sleep(1)
+    return jobs, total
+
+
+REDROVER_RE = re.compile(
+    r'"__typename":"SimpleJobPosting","id":"(\d+)","externalId":"[^"]*","name":"((?:[^"\\]|\\.)*)"'
+    r'.*?"category":\{[^}]*"name":"([^"]*)"\}.*?"location":(?:null|\{[^}]*"name":"([^"]*)"\})'
+    r'.*?"activePublicOnDateUtc":(?:null|"([^"]*)")', re.S)
+
+
+def scrape_redrover(source, session):
+    """Red Rover K12 job board (e.g. West Ada). Postings are embedded in the page."""
+    url = f"https://jobs.redroverk12.com/org/{source['org']}"
+    resp = session.get(url, timeout=TIMEOUT)
+    resp.raise_for_status()
+    text = resp.text.replace('\\\\\\"', "'").replace('\\"', '"')
+    jobs, seen = [], set()
+    for job_id, name, category, location, posted in REDROVER_RE.findall(text):
+        if job_id in seen:
+            continue
+        seen.add(job_id)
+        title = clean(json.loads(f'"{name}"'))
+        if not is_music_job(title, category):
+            continue
+        jobs.append({
+            "id": f"redrover:{source['org']}:{job_id}",
+            "title": title,
+            "district": source["name"],
+            "state": source["state"],
+            "location": clean(location).title(),
+            "position_type": category,
+            "date_posted": (posted or "")[:10] or None,
+            "closing_date": "",
+            "description": "",
+            "keywords": matched_keywords(title, category),
+            "url": f"{url}/opening/{job_id}",
+        })
+    return jobs, len(seen)
+
+
 # Each source in sources.json names its scraper; districts default to AppliTrack.
 SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea,
             "schoolspring": scrape_schoolspring, "taleo": scrape_taleo,
-            "canyons": scrape_canyons, "davis": scrape_davis}
+            "canyons": scrape_canyons, "davis": scrape_davis,
+            "oracle": scrape_oracle, "winocular": scrape_winocular,
+            "powerschool_ats": scrape_powerschool_ats,
+            "redrover": scrape_redrover}
 
 
 def load_previous():
