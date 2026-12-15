@@ -297,9 +297,132 @@ def scrape_schoolspring(source, session):
     return jobs, searched
 
 
+def scrape_taleo(source, session):
+    """Oracle Taleo career section (e.g. Clark County School District)."""
+    host, section, portal = source["host"], source.get("section", "2"), source["portal"]
+    url = f"https://{host}/careersection/rest/jobboard/searchjobs"
+    headers = {"Content-Type": "application/json", "tz": "GMT-07:00", "tzname": "America/Denver"}
+    jobs, page, total = [], 1, 0
+    while True:
+        body = {"multilineEnabled": False,
+                "sortingSelection": {"sortBySelectionParam": "3", "ascendingSortingOrder": "false"},
+                "fieldData": {"fields": {"KEYWORD": "", "LOCATION": "", "CATEGORY": ""}, "valid": True},
+                "filterSelectionParam": {"searchFilterSelections": []},
+                "advancedSearchFiltersSelectionParam": {"searchFilterSelections": []},
+                "pageNo": page}
+        resp = session.post(url, params={"lang": "en", "portal": portal}, json=body,
+                            headers=headers, timeout=TIMEOUT)
+        resp.raise_for_status()
+        data = resp.json()
+        total = data.get("pagingData", {}).get("totalCount", 0)
+        reqs = data.get("requisitionList") or []
+        for req in reqs:
+            cols = req.get("column") or []
+            title = clean(cols[0]) if cols else ""
+            if not is_music_job(title):
+                continue
+            location = ""
+            if len(cols) > 1:
+                try:
+                    location = ", ".join(json.loads(cols[1]))
+                except (ValueError, TypeError):
+                    location = clean(cols[1])
+            posted = None
+            if len(cols) > 2:
+                try:
+                    posted = datetime.strptime(cols[2], "%b %d, %Y").date().isoformat()
+                except ValueError:
+                    pass
+            jobs.append({
+                "id": f"taleo:{host}:{req.get('jobId')}",
+                "title": title.title() if title.isupper() else title,
+                "district": source["name"],
+                "state": source["state"],
+                "location": location.title(),
+                "position_type": "",
+                "date_posted": posted,
+                "closing_date": "",
+                "description": "",
+                "keywords": matched_keywords(title),
+                "url": f"https://{host}/careersection/{section}/jobdetail.ftl?job={req.get('contestNo')}&lang=en",
+            })
+        if not reqs or page * data.get("pagingData", {}).get("pageSize", 25) >= total:
+            break
+        page += 1
+        time.sleep(1)
+    return jobs, total
+
+
+def scrape_canyons(source, session):
+    """Canyons School District's own job site (DataTables JSON feed)."""
+    base = "https://jobs.canyonsdistrict.org/hr/"
+    params = {"jf": 0, "cat": 0, "loc": 0, "jt": 0, "sEcho": 1, "iColumns": 7,
+              "iDisplayStart": 0, "iDisplayLength": 1000, "sSearch": "",
+              "iSortCol_0": 4, "sSortDir_0": "desc", "iSortingCols": 1}
+    resp = session.get(base + "server_home.cfm", params=params, timeout=TIMEOUT)
+    resp.raise_for_status()
+    rows = resp.json().get("aaData") or []
+    jobs = []
+    for row in rows:
+        title, category, location, job_type, posted, closing, link = (row + [""] * 7)[:7]
+        title = clean(title)
+        if not is_music_job(title, category):
+            continue
+        jid = re.search(r"jid=(\d+)", link or "")
+        jobs.append({
+            "id": f"canyons:{jid.group(1) if jid else title}",
+            "title": title,
+            "district": source["name"],
+            "state": source["state"],
+            "location": clean(location),
+            "position_type": " / ".join(x for x in [clean(category), clean(job_type)] if x),
+            "date_posted": parse_date(posted),
+            "closing_date": clean(closing),
+            "description": "",
+            "keywords": matched_keywords(title, category),
+            "url": base + (f"viewjob.cfm?jid={jid.group(1)}" if jid else "home.cfm"),
+        })
+    return jobs, len(rows)
+
+
+def scrape_davis(source, session):
+    """Davis School District's own job site (dsdjobs.net JSON list)."""
+    jobs, page, total = [], 1, 0
+    while True:
+        resp = session.get("https://dsdjobs.net/Jobs/GetList",
+                           params={"page": page, "keywords": ""}, timeout=TIMEOUT)
+        resp.raise_for_status()
+        data = resp.json()
+        total = data.get("total", 0)
+        items = data.get("announcements") or []
+        for item in items:
+            title = clean(item.get("title"))
+            if item.get("inHouse") or not is_music_job(title):
+                continue
+            jobs.append({
+                "id": f"davis:{item['id']}",
+                "title": title,
+                "district": source["name"],
+                "state": source["state"],
+                "location": clean(item.get("location")),
+                "position_type": clean(item.get("category")).title(),
+                "date_posted": None,
+                "closing_date": (item.get("closingDate") or "")[:10],
+                "description": "",
+                "keywords": matched_keywords(title),
+                "url": f"https://dsdjobs.net/announcement/{item['id']}",
+            })
+        if not items or page * (data.get("pageSize") or 50) >= total:
+            break
+        page += 1
+        time.sleep(1)
+    return jobs, total
+
+
 # Each source in sources.json names its scraper; districts default to AppliTrack.
 SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea,
-            "schoolspring": scrape_schoolspring}
+            "schoolspring": scrape_schoolspring, "taleo": scrape_taleo,
+            "canyons": scrape_canyons, "davis": scrape_davis}
 
 
 def load_previous():
@@ -322,6 +445,7 @@ def main():
 
     all_jobs, report = [], []
     to_check = [(d, "applitrack") for d in sources.get("applitrack", [])]
+    to_check += [(d, d["scraper"]) for d in sources.get("other_districts", [])]
     to_check += [(b, b["scraper"]) for b in sources.get("music_boards", [])]
     for district, kind in to_check:
         scraper = SCRAPERS[kind]

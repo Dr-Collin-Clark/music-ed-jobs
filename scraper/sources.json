@@ -211,5 +211,25 @@
    "name": "SchoolSpring search (UT, NV, NM, CO, WY, ID)",
    "scraper": "schoolspring"
   }
+ ],
+ "other_districts": [
+  {
+   "state": "NV",
+   "name": "Clark County School District",
+   "scraper": "taleo",
+   "host": "ccsd.taleo.net",
+   "section": "2",
+   "portal": "10100010147"
+  },
+  {
+   "state": "UT",
+   "name": "Canyons School District",
+   "scraper": "canyons"
+  },
+  {
+   "state": "UT",
+   "name": "Davis School District",
+   "scraper": "davis"
+  }
  ]
 }
