@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:32+00:00",
+ "updated": "2026-12-15T23:39+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -156,6 +156,23 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "schoolspring:6019218",
+   "title": "DVE - MUSIC TEACHER - 26-27-06",
+   "district": "Desert View Elementary",
+   "state": "NM",
+   "location": "Los Lunas",
+   "position_type": "",
+   "date_posted": "2026-12-11",
+   "closing_date": "2027-02-27",
+   "description": "POSITION AVAILABLE: MUSIC TEACHER MINIMUM QUALIFICATIONS: 1. Bachelor\u2019s degree in education from an accredited college or university. 2. Valid licensure from State Dept. of Education. 3. Must be highly qualified in the area of Instruction SALARY AND WORK YEAR: As established by\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://llschools.tedk12.com/hire/ViewJob.aspx?JobID=11378",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "applitrack:graniteschools:27247",
    "title": "Granger High School - .5 FTE - Choral Music Teacher - External Applicants only (One Year Only)",
    "district": "Granite School District",
@@ -188,6 +205,23 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36615",
    "source": "TMEA job board",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:6016492",
+   "title": "Fremont High School - PT Choir Teacher (30780) [Temporary]",
+   "district": "Fremont High School",
+   "state": "UT",
+   "location": "Ogden",
+   "position_type": "",
+   "date_posted": "2026-12-10",
+   "closing_date": "",
+   "description": "Title: Secondary Teacher Calendar/Contract: 182 Days Salary Schedule: Certified Educator Salary Schedule (multiply figures by 0.5 FTE factor) Hours: 8.0 hours, every other day (A/B day schedule) Benefits-Eligible : As outlined in the Benefits Guide FLSA Status: Exempt\u2026",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://wsd.tedk12.com/hire/ViewJob.aspx?JobID=12978",
+   "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   },
   {
@@ -238,6 +272,23 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36614",
    "source": "TMEA job board",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5751173",
+   "title": "Music Teacher",
+   "district": "Pe\u00f1asco Independent School District",
+   "state": "NM",
+   "location": "Pe\u00f1asco",
+   "position_type": "",
+   "date_posted": "2026-12-09",
+   "closing_date": "2027-01-31",
+   "description": "Music Teacher QUALIFICATIONS AND DUTIES OF A CERTIFIED INSTRUCTOR POSITION: CERTIFIED INSTRUCTOR QUALIFICATIONS: Properly certified in all areas of assignment Demonstrates cooperativeness and a willingness to carry-out assigned tasks and performance responsibility; Appropriate\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://acses.tedk12.com/hire/ViewJob.aspx?JobID=660",
+   "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   },
   {
@@ -342,6 +393,23 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "schoolspring:3879810",
+   "title": "26-27 Music Teacher",
+   "district": "School of Dreams Academy 6-12",
+   "state": "NM",
+   "location": "Los Lunas",
+   "position_type": "",
+   "date_posted": "2026-12-03",
+   "closing_date": "2027-06-01",
+   "description": "School of Dreams Academy is currently hiring Highly Qualified Middle School/High School Science Teachers for the 2026-2027 school year. We look forward to meeting you. Job Title: Music Teacher Minimum Qualifications Bachelor\u2019s degree from a regionally accredited college or\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://sodacharter.tedk12.com/hire/ViewJob.aspx?JobID=38",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
    "id": "tmea:36605",
    "title": "Band Director, Head",
    "district": "Ingleside ISD",
@@ -407,6 +475,40 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36602",
    "source": "TMEA job board",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:6004725",
+   "title": "Music/Instrumental Teacher (Adams Elementary)- Colorado Springs School District 11",
+   "district": "ADAMS ELEMENTARY SCHOOL",
+   "state": "CO",
+   "location": "Colorado Springs",
+   "position_type": "",
+   "date_posted": "2026-11-30",
+   "closing_date": "",
+   "description": "Position Profile Position: Music/Instrumental Teacher Department/School: Adams Elementary School Reports To: Principal FTE: 0.2 Days/Year: 187 Salary Schedule: 2026-2027 Teacher/SSP Salary Schedule, School Based Positions (Group A) FLSA Status: Exempt Applicants must be legally\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://d11.tedk12.com/hire/ViewJob.aspx?JobID=1486",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:6003536",
+   "title": "Summit High School Spring Musical Production Team",
+   "district": "Summit High School",
+   "state": "CO",
+   "location": "Breckenridge",
+   "position_type": "",
+   "date_posted": "2026-11-30",
+   "closing_date": "2026-12-18",
+   "description": "Summit High School \u2013 Spring Musical Production Team Production: Frozen the Musical Performance Dates: April 2\u20134 and April 9\u201311, 2027 Reports to: Spring Musical Producer / SHS Athletics and Activities / SHS Admin Plans, develops, and implements a high-quality musical theatre\u2026",
+   "keywords": [
+    "musical"
+   ],
+   "url": "https://summitsd.tedk12.com/hire/ViewJob.aspx?JobID=3447",
+   "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   },
   {
@@ -1190,6 +1292,126 @@
    "url": "https://dhs.leeschools.net/",
    "source": "FMEA Job Bank",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5913547",
+   "title": "Mariachi Band Teacher - EVHS",
+   "district": "Espanola Valley High School",
+   "state": "NM",
+   "location": "Espa\u00f1ola",
+   "position_type": "",
+   "date_posted": "2026-09-02",
+   "closing_date": "",
+   "description": "Title: Mariachi Music Teacher Work Unit/Location: Assigned Work Site Reports to: Site Principal Supervises: Students Contract Length: 163 days 4-day week Pay Schedule: Per approved salary schedule Overtime Status: Must be approved Hours: 7:16 am \u2013 3:45 pm Union Status: Union\u2026",
+   "keywords": [
+    "band",
+    "mariachi"
+   ],
+   "url": "https://espanola.tedk12.com/hire/ViewJob.aspx?JobID=5717",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5895841",
+   "title": "SHES Music Teacher",
+   "district": "Sonoma Heights Elementary School",
+   "state": "NV",
+   "location": "Winnemucca",
+   "position_type": "",
+   "date_posted": "2026-08-28",
+   "closing_date": "",
+   "description": "1. Must hold the proper certification and endorsements as required by the State Board of Education. Qualifying License: Elementary K-8 Qualifying Endorsement: All Elementary Subjects: Music 2. Such alternatives to the above as the Board of Trustees may find appropriate and\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://hcsdnv.tedk12.com/hire/ViewJob.aspx?JobID=3331",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5892234",
+   "title": "2026-27 Applicant Pool-Music Coach-All School Locations",
+   "district": "Poudre School District",
+   "state": "CO",
+   "location": "Fort Collins",
+   "position_type": "",
+   "date_posted": "2026-08-18",
+   "closing_date": "2027-07-01",
+   "description": "View Job Description Here Information specific to this position: Multiple positions avaialble. Frequency of duties, percent of time and work year may vary based on department or building assignment. Pay Range: $25.75/hour Hours/day: Varied based on assignment Benefits include:\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://psdschools.tedk12.com/hire/ViewJob.aspx?JobID=14327",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5228919",
+   "title": "26-27 SY Volunteer-BAND",
+   "district": "Athletic Department",
+   "state": "NM",
+   "location": "Deming",
+   "position_type": "",
+   "date_posted": "2026-06-18",
+   "closing_date": "",
+   "description": "SCHOOL VOLUNTEER 26-27 SY (BAND) Supervisor: Principal/Teacher/District Administrator General Job Description: Various volunteer duties at school sites on an as-needed basis. Essential Duties and Responsibilities: Assist teachers as classroom helpers with the preparation of\u2026",
+   "keywords": [
+    "band"
+   ],
+   "url": "https://deming.tedk12.com/hire/ViewJob.aspx?JobID=9049",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:3479158",
+   "title": "Music Teacher SY 26-27",
+   "district": "Lydia Rippey Elementary School",
+   "state": "NM",
+   "location": "Aztec",
+   "position_type": "",
+   "date_posted": "2026-06-08",
+   "closing_date": "",
+   "description": "AZTEC MUNICIPAL SCHOOL DISTRICT Job Description Elementary Teacher Job Summary Under the immediate direction of the principal, to provide an education program for Elementary students in one session and assist other school programs as assigned. Reports to: Building Principal\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://aztec.tedk12.com/hire/ViewJob.aspx?JobID=24",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5738469",
+   "title": "Music Teacher -",
+   "district": "Naaba Ani Elementary",
+   "state": "NM",
+   "location": "Bloomfield",
+   "position_type": "",
+   "date_posted": "2026-05-26",
+   "closing_date": "",
+   "description": "General Job Description: The Music Teacher instructs students in general music. The Music Teacher will provide guidance and instructional experiences that are academically and developmentally appropriate for each student assigned to that classroom. Work Schedule: Contract Days:\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://bloomfieldnm.tedk12.com/hire/ViewJob.aspx?JobID=3794",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:5668428",
+   "title": "DYAD Elective Music Consultant AAL",
+   "district": "AAL",
+   "state": "CO",
+   "location": "Aurora",
+   "position_type": "",
+   "date_posted": "2026-04-24",
+   "closing_date": "",
+   "description": "Third Future Schools is a high-achieving and growing network of charter schools. The network\u2019s school in Aurora, CO , Academy of Advanced Learning , is seeking a DYAD Music Consultant to lead engaging elective classes for students. Third Future Schools will provide student\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://tfs.tedk12.com/hire/ViewJob.aspx?JobID=476",
+   "source": "SchoolSpring",
+   "first_seen": "2026-12-15"
   }
  ],
  "other_boards": [
@@ -1460,6 +1682,13 @@
    "state": "FL",
    "postings": 18,
    "music": 18,
+   "status": "ok"
+  },
+  {
+   "district": "SchoolSpring search (UT, NV, NM, CO, WY, ID)",
+   "state": "All",
+   "postings": 110,
+   "music": 13,
    "status": "ok"
   }
  ]
