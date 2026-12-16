@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-16T01:21+00:00",
+ "updated": "2026-12-16T01:26+00:00",
  "jobs": [
-  {
-   "id": "cba:piano-teacher-payam-music",
-   "title": "Piano Teacher",
-   "district": "Payam Music",
-   "state": "CO",
-   "location": "",
-   "position_type": "",
-   "date_posted": null,
-   "closing_date": "02/08/2026 or when filled",
-   "description": "Payam Music (as featured on CBS 60 Minutes) is opening a new piano school in Centennial (Denver Metro South) and hiring part-time piano teachers for private 1:1 lessons with kids and teens. Our patent-pending curriculum uses an innovative letter-and-number notation so beginners\u2026",
-   "keywords": [
-    "piano"
-   ],
-   "url": "https://calendly.com/ira-payammusic/interview-with-payam-music-piano-teacher",
-   "source": "Colorado Bandmasters Association",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "id": "cba:colorado-bandmasters-association-6388-s-dexter-st-centennial-co-80121-cba-is-a-501-c-3-tax-exempt-or",
-   "title": "Colorado Bandmasters Association 6388 S. Dexter St. Centennial, CO 80121 CBA is a 501 (c)(3) Tax-Exempt Organization.",
-   "district": "\u00a9 2026 Colorado Bandmasters Association",
-   "state": "CO",
-   "location": "",
-   "position_type": "",
-   "date_posted": null,
-   "closing_date": "",
-   "description": "Proudly Built by BCStudios",
-   "keywords": [
-    "band"
-   ],
-   "url": "https://www.coloradobandmasters.org/job-postings",
-   "source": "Colorado Bandmasters Association",
-   "first_seen": "2026-12-16"
-  },
   {
    "id": "tmea:36619",
    "title": "Band Director / General Music Teacher",
@@ -255,23 +221,6 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36615",
    "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "schoolspring:6016492",
-   "title": "Fremont High School - PT Choir Teacher (30780) [Temporary]",
-   "district": "Fremont High School",
-   "state": "UT",
-   "location": "Ogden",
-   "position_type": "",
-   "date_posted": "2026-12-10",
-   "closing_date": "",
-   "description": "Title: Secondary Teacher Calendar/Contract: 182 Days Salary Schedule: Certified Educator Salary Schedule (multiply figures by 0.5 FTE factor) Hours: 8.0 hours, every other day (A/B day schedule) Benefits-Eligible : As outlined in the Benefits Guide FLSA Status: Exempt\u2026",
-   "keywords": [
-    "choir"
-   ],
-   "url": "https://wsd.tedk12.com/hire/ViewJob.aspx?JobID=12978",
-   "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   },
   {
@@ -2141,8 +2090,8 @@
    "city": "",
    "url": "https://www.coloradobandmasters.org/job-postings",
    "kind": "board",
-   "postings": 2,
-   "music": 2,
+   "postings": 0,
+   "music": 0,
    "status": "ok"
   },
   {
