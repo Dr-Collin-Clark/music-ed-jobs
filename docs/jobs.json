@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:26+00:00",
+ "updated": "2026-12-16T01:42+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -1169,6 +1169,24 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "omea:74104203",
+   "title": "LIS/LMS Music Teacher - Grades 5-8 Band and Stage Band - one year placement",
+   "district": "Loveland City Schools",
+   "state": "OH",
+   "location": "Loveland",
+   "position_type": "",
+   "date_posted": "2026-10-21",
+   "closing_date": "2027-01-19",
+   "description": "LINK: https://www.applitrack.com/greatercincinnati/OnlineApp/JobPostings/View.asp?AppliTrackJobId=46877 Category: Middle School Teaching/Music Location: Loveland Intermediate/Middle School Date of Availability: 11/02/2026 Date Closing: 10/26/2026 CERTIFIED POSITION(S) AVAILABLE 2",
+   "keywords": [
+    "band",
+    "music"
+   ],
+   "url": "https://portal.omea-ohio.org/members/classifieds4.php?org_id=OMEA",
+   "source": "OMEA Job Board (Ohio)",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "applitrack:sweetwater:5944",
    "title": "Music Teacher 4-6",
    "district": "Sweetwater County School District 1",
@@ -1216,6 +1234,26 @@
    "url": "https://www.tmea.org/jobs/search/?jid=36563",
    "source": "TMEA job board",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "omea:74068765",
+   "title": "Vocal Music (HS/MS Choir)",
+   "district": "Bellefontaine City School",
+   "state": "OH",
+   "location": "Bellefontaine",
+   "position_type": "",
+   "date_posted": "2026-10-19",
+   "closing_date": "2027-05-28",
+   "description": "Bellefontaine City Schools is looking for a vocal music teacher at the middle school and high school level. Job duties would include 6th, 7th, 8th grade choir, high school Symphonic choir (auditioned), high school Concert choir. Supplemental positions available for HS show choir ",
+   "keywords": [
+    "choir",
+    "music",
+    "musical",
+    "vocal music"
+   ],
+   "url": "https://portal.omea-ohio.org/members/classifieds4.php?org_id=OMEA",
+   "source": "OMEA Job Board (Ohio)",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "tmea:36562",
@@ -1269,6 +1307,23 @@
    "url": "https://flmusiced.org/FLmusicApps/JobBank/",
    "source": "FMEA Job Bank",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "omea:73931901",
+   "title": "Elementary Music Teacher (K-6) Year Long Sub for 2026-2027",
+   "district": "New Bremen Local Schools",
+   "state": "OH",
+   "location": "New Bremen",
+   "position_type": "",
+   "date_posted": "2026-10-13",
+   "closing_date": "2027-01-11",
+   "description": "JOB SUMMARY New Bremen Local School District is seeking qualified candidates for the position of long-term sub for Elementary Music. This position is for the remainder of the 2026-2027 school year. Interested candidates should submit the following information using our online app",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://portal.omea-ohio.org/members/classifieds4.php?org_id=OMEA",
+   "source": "OMEA Job Board (Ohio)",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "fmea:part-time-30-band-director-please-apply-online-https-www-applitrack-com-stjohns-onlineapp-sabal-chase-academy-10-12-2026",
@@ -2102,6 +2157,16 @@
    "kind": "board",
    "postings": 14,
    "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "OMEA Job Board (Ohio)",
+   "state": "OH",
+   "city": "",
+   "url": "https://portal.omea-ohio.org/members/classifieds4.php?org_id=OMEA",
+   "kind": "board",
+   "postings": 12,
+   "music": 3,
    "status": "ok"
   }
  ]
