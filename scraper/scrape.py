@@ -735,9 +735,12 @@ def scrape_cba(source, session):
     jobs = []
     for post in postings:
         parts = post["parts"]
-        if not parts:
-            continue
         body = " | ".join(parts)
+        if not parts or not re.search(r"Close Date|Apply|Description:", body):
+            continue  # skip page headings and the footer
+        closes = re.search(r"Close Date:\s*(\d{1,2}/\d{1,2}/\d{4})", body)
+        if closes and parse_date(closes.group(1)) and parse_date(closes.group(1)) < date.today().isoformat():
+            continue  # posting has expired
         org = parts[0][:80]
         close = re.search(r"Close Date:\s*([^|]+)", body)
         apply = re.search(r"(?:Learn More/Apply|Apply):\s*(https?://[^\s|]+)", body)
@@ -845,6 +848,11 @@ def main():
                            "kind": "board" if kind in BOARD_KINDS else "district",
                            "postings": 0, "music": 0, "status": f"error: {exc}"})
         time.sleep(1)  # be polite to district servers
+
+    unique = {}
+    for job in all_jobs:  # the same SchoolSpring job can come from two searches
+        unique.setdefault(job["id"], job)
+    all_jobs = list(unique.values())
 
     for job in all_jobs:
         job["first_seen"] = previous.get(job["id"], {}).get("first_seen", today)
