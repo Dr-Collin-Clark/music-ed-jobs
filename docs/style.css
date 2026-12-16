@@ -42,7 +42,7 @@ h3 { font-size: 1.1rem; margin: 26px 0 6px; }
 .hero { background: linear-gradient(135deg, var(--blue) 0%, var(--blue-2) 100%); color: #fff; }
 .hero .wrap { padding: 56px 20px 48px; }
 .hero h1 { color: #fff; font-size: clamp(2.1rem, 5.5vw, 3.4rem); max-width: 820px; }
-.hero .eyebrow { color: var(--red); font-size: .95rem; font-weight: 800; }
+.hero .eyebrow { color: var(--red); font-size: .95rem; font-weight: 800; display: inline-block; background: #fff; padding: 7px 12px; border-radius: 6px; margin-bottom: 16px; }
 .hero p { color: #dbe6f0; font-size: 1.15rem; max-width: 700px; margin: 0; }
 
 /* Bubble links */
