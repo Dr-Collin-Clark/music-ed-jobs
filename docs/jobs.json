@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-16T00:58+00:00",
+ "updated": "2026-12-16T01:21+00:00",
  "jobs": [
+  {
+   "id": "cba:piano-teacher-payam-music",
+   "title": "Piano Teacher",
+   "district": "Payam Music",
+   "state": "CO",
+   "location": "",
+   "position_type": "",
+   "date_posted": null,
+   "closing_date": "02/08/2026 or when filled",
+   "description": "Payam Music (as featured on CBS 60 Minutes) is opening a new piano school in Centennial (Denver Metro South) and hiring part-time piano teachers for private 1:1 lessons with kids and teens. Our patent-pending curriculum uses an innovative letter-and-number notation so beginners\u2026",
+   "keywords": [
+    "piano"
+   ],
+   "url": "https://calendly.com/ira-payammusic/interview-with-payam-music-piano-teacher",
+   "source": "Colorado Bandmasters Association",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "cba:colorado-bandmasters-association-6388-s-dexter-st-centennial-co-80121-cba-is-a-501-c-3-tax-exempt-or",
+   "title": "Colorado Bandmasters Association 6388 S. Dexter St. Centennial, CO 80121 CBA is a 501 (c)(3) Tax-Exempt Organization.",
+   "district": "\u00a9 2026 Colorado Bandmasters Association",
+   "state": "CO",
+   "location": "",
+   "position_type": "",
+   "date_posted": null,
+   "closing_date": "",
+   "description": "Proudly Built by BCStudios",
+   "keywords": [
+    "band"
+   ],
+   "url": "https://www.coloradobandmasters.org/job-postings",
+   "source": "Colorado Bandmasters Association",
+   "first_seen": "2026-12-16"
+  },
   {
    "id": "tmea:36619",
    "title": "Band Director / General Music Teacher",
@@ -188,6 +222,22 @@
     "music"
    ],
    "url": "https://www.applitrack.com/graniteschools/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=27247&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "id": "schoolspring:6016492",
+   "title": "Fremont High School - PT Choir Teacher (30780) [Temporary]",
+   "district": "Weber School District",
+   "state": "UT",
+   "location": "Fremont High School",
+   "position_type": "",
+   "date_posted": "2026-12-10",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://wsd.schoolspring.com/?jobid=6016492",
    "first_seen": "2026-12-15"
   },
   {
@@ -1590,31 +1640,38 @@
    "url": "https://careers.nafme.org/jobs/"
   },
   {
-   "name": "Teach Music Job Bank (national)",
-   "url": "https://jobs.teachmusic.org/"
-  },
-  {
-   "name": "Colorado Bandmasters Association job postings",
-   "url": "https://www.coloradobandmasters.org/job-postings"
-  },
-  {
-   "name": "Colorado statewide educator job boards (CDE)",
-   "url": "https://ed.cde.state.co.us/educatortalent/coloradoteachingjobs"
-  },
-  {
-   "name": "Teach Utah (USBE)",
-   "url": "https://schools.utah.gov/teachutah/"
-  },
-  {
-   "name": "Idaho State Dept. of Education job openings",
-   "url": "https://sde.idaho.gov/job-openings"
-  },
-  {
    "name": "Jeffco Public Schools",
    "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3",
    "state": "CO",
    "city": "Golden / Lakewood",
    "district": true
+  },
+  {
+   "state": "UT",
+   "city": "Ogden (statewide campuses)",
+   "district": true,
+   "name": "Utah Schools for the Deaf and the Blind",
+   "url": "https://www.usdb.org/about/jobs/"
+  },
+  {
+   "name": "SchoolSpring music search (nationwide)",
+   "url": "https://www.schoolspring.com/jobs?keyword=music"
+  },
+  {
+   "name": "CASE Job Center (Colorado school leadership jobs)",
+   "url": "https://www.co-case.org/networking/opening_search.asp"
+  },
+  {
+   "name": "Connecting Colorado job search (state workforce site)",
+   "url": "https://www.connectingcolorado.com/"
+  },
+  {
+   "name": "K12JobSpot (many Frontline districts nationwide)",
+   "url": "https://www.k12jobspot.com/"
+  },
+  {
+   "name": "TEACH Colorado district job boards",
+   "url": "https://colorado.teach.org/teach-without-license#jobs"
   }
  ],
  "sources": [
@@ -1929,6 +1986,26 @@
    "status": "ok"
   },
   {
+   "district": "Tintic School District",
+   "state": "UT",
+   "city": "Eureka",
+   "url": "https://www.applitrack.com/tintic/onlineapp/default.aspx?all=1",
+   "kind": "district",
+   "postings": 0,
+   "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Washington County School District",
+   "state": "UT",
+   "city": "St. George",
+   "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
+   "kind": "district",
+   "postings": 23,
+   "music": 0,
+   "status": "ok"
+  },
+  {
    "district": "Clark County School District",
    "state": "NV",
    "city": "Las Vegas",
@@ -1999,6 +2076,36 @@
    "status": "ok"
   },
   {
+   "district": "Weber School District",
+   "state": "UT",
+   "city": "Ogden",
+   "url": "https://wsd.schoolspring.com/",
+   "kind": "district",
+   "postings": 118,
+   "music": 1,
+   "status": "ok"
+  },
+  {
+   "district": "Wasatch County School District",
+   "state": "UT",
+   "city": "Heber City",
+   "url": "https://wasatch.edu/employment/",
+   "kind": "district",
+   "postings": 25,
+   "music": 0,
+   "status": "ok"
+  },
+  {
+   "district": "Wayne School District",
+   "state": "UT",
+   "city": "Bicknell / Loa",
+   "url": "https://www.waynesd.org/district/employment-opportunities.html",
+   "kind": "district",
+   "postings": 33,
+   "music": 0,
+   "status": "ok"
+  },
+  {
    "district": "TMEA Job Vacancy Board (Texas)",
    "state": "TX",
    "city": "",
@@ -2026,6 +2133,26 @@
    "kind": "board",
    "postings": 110,
    "music": 13,
+   "status": "ok"
+  },
+  {
+   "district": "Colorado Bandmasters Association job postings",
+   "state": "CO",
+   "city": "",
+   "url": "https://www.coloradobandmasters.org/job-postings",
+   "kind": "board",
+   "postings": 2,
+   "music": 2,
+   "status": "ok"
+  },
+  {
+   "district": "Colorado Rural Education Collaborative job board",
+   "state": "CO",
+   "city": "",
+   "url": "https://www.generationschools.org/job-board",
+   "kind": "board",
+   "postings": 14,
+   "music": 0,
    "status": "ok"
   }
  ]
