@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:57+00:00",
+ "updated": "2026-12-16T00:04+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -1587,6 +1587,10 @@
    "url": "https://flmusiced.org/FLmusicApps/JobBank/"
   },
   {
+   "name": "Washoe County School District job board (Reno, Nevada)",
+   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845"
+  },
+  {
    "name": "NAfME Career Center (national)",
    "url": "https://careers.nafme.org/jobs/"
   },
@@ -1840,7 +1844,7 @@
   {
    "district": "Clark County School District",
    "state": "NV",
-   "postings": 214,
+   "postings": 213,
    "music": 2,
    "status": "ok"
   },
@@ -1868,16 +1872,9 @@
   {
    "district": "Boise School District",
    "state": "ID",
-   "postings": 70,
+   "postings": 68,
    "music": 1,
    "status": "ok"
-  },
-  {
-   "district": "Washoe County School District",
-   "state": "NV",
-   "postings": 0,
-   "music": 0,
-   "status": "error: HTTP 200, 31204 bytes, page title 'Unsupported Browser'"
   },
   {
    "district": "West Ada School District",
