@@ -796,7 +796,52 @@ def scrape_page_watch(source, session):
     return jobs, max(len(lines), 1)
 
 
-BOARD_KINDS = {"tmea", "fmea", "schoolspring", "squarespace", "cba"}
+def scrape_omea(source, session):
+    """Ohio Music Education Association job board (loads its list from classifieds4_content.php)."""
+    resp = session.get(source["feed"], params={"org_id": "OMEA", "ad_cat_id": "0", "type": "ALL",
+                                               "state": "ALL", "sort": "0", "keyword": ""}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    entries = soup.select(".class-entry")
+    jobs = []
+    for entry in entries:
+        title_el, detail = entry.find("span"), entry.select_one("[id^=detail_]")
+        if not title_el or not detail or not detail.get("id", "").replace("detail_", "").isdigit():
+            continue
+        ad_id = detail["id"].replace("detail_", "")
+        title = clean(title_el.get_text(" "))
+        text = entry.get_text("\n")
+        def grab(label):
+            m = re.search(label + r":\s*([^\n]+)", text)
+            return clean(m.group(1)) if m else ""
+        employer, city = grab("Employer"), grab("City")
+        full = entry.select_one(f"#detail_value_{ad_id}")
+        description = clean(full.get_text(" ") if full else "")
+        # This board also carries church, community-choir and private-studio ads: keep schools only.
+        if not re.search(r"school|district|academy|k-?12", employer, re.I):
+            continue
+        if not is_music_job(title, description):
+            continue
+        posted = re.search(r"Posted\s+(\d{1,2}/\d{1,2}/\d{4})", text)
+        expires = re.search(r"Expires\s+(\d{1,2}/\d{1,2}/\d{4})", text)
+        jobs.append({
+            "id": f"omea:{ad_id}",
+            "title": title,
+            "district": employer,
+            "state": "OH",
+            "location": city,
+            "position_type": "",
+            "date_posted": parse_date(posted.group(1)) if posted else None,
+            "closing_date": parse_date(expires.group(1)) if expires else "",
+            "description": description[:280],
+            "keywords": matched_keywords(title, description),
+            "url": source["url"],
+            "source": source["name"],
+        })
+    return jobs, len(entries)
+
+
+BOARD_KINDS = {"tmea", "fmea", "schoolspring", "squarespace", "cba", "omea"}
 
 
 # Each source in sources.json names its scraper; districts default to AppliTrack.
@@ -807,7 +852,8 @@ SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape
             "powerschool_ats": scrape_powerschool_ats,
             "redrover": scrape_redrover, "wspace": scrape_wspace,
             "schoolspring_domain": scrape_schoolspring_domain, "rss": scrape_rss,
-            "squarespace": scrape_squarespace, "cba": scrape_cba, "page_watch": scrape_page_watch}
+            "squarespace": scrape_squarespace, "cba": scrape_cba, "page_watch": scrape_page_watch,
+            "omea": scrape_omea}
 
 
 def load_previous():

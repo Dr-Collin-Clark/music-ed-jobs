@@ -311,6 +311,13 @@
    "scraper": "squarespace",
    "feed": "https://www.generationschools.org/job-board",
    "url": "https://www.generationschools.org/job-board"
+  },
+  {
+   "state": "OH",
+   "name": "OMEA Job Board (Ohio)",
+   "scraper": "omea",
+   "feed": "https://portal.omea-ohio.org/members/classifieds4_content.php",
+   "url": "https://portal.omea-ohio.org/members/classifieds4.php?org_id=OMEA"
   }
  ],
  "other_districts": [

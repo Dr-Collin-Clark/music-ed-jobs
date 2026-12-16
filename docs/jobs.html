@@ -23,7 +23,7 @@
   <header class="page-head">
     <p class="eyebrow">Job Board</p>
     <h1>Music Education Job Board</h1>
-    <p class="lede">K-12 music, band, choir, orchestra and jazz teaching jobs gathered in one place. Every day it checks school district job sites in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho, plus the TMEA (Texas) and FMEA (Florida) music job boards, and lists every posting that mentions music.</p>
+    <p class="lede">K-12 music, band, choir, orchestra and jazz teaching jobs gathered in one place. Every day it checks school district job sites in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho, plus the TMEA (Texas), FMEA (Florida) and OMEA (Ohio) music job boards, and lists every posting that mentions music.</p>
     <div class="callout red" style="margin-top:16px">
       <strong>It doesn't search everywhere.</strong> Some districts post jobs in places it can't read, and new postings can take a day to appear. Always check a district's own site before you assume there's nothing open. <a href="sources.html">See every district and job board it checks, with links to their job sites →</a>
     </div>
@@ -45,7 +45,7 @@
 </main>
 
 <script>
-const STATES = ["All", "UT", "NV", "NM", "CO", "WY", "ID", "TX", "FL"];
+const STATES = ["All", "UT", "NV", "NM", "CO", "WY", "ID", "TX", "FL", "OH"];
 const NEW_DAYS = 7;
 let data = { jobs: [] }, activeState = "All";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
