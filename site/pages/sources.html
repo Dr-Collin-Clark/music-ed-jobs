@@ -27,7 +27,7 @@
 <script>
 const NAMES = { UT: "Utah", NV: "Nevada", NM: "New Mexico", CO: "Colorado", WY: "Wyoming", ID: "Idaho" };
 const ORDER = ["UT", "NV", "NM", "CO", "WY", "ID"];
-const COVERS = { TX: "Texas", FL: "Florida", All: "All six states" };
+const COVERS = { TX: "Texas", FL: "Florida", CO: "Colorado", All: "All six states" };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const status = s => s.status === "ok" ? `<span class="ok">Working</span> · ${s.music} music job${s.music === 1 ? "" : "s"} now` : `<span class="warn">Not loading right now</span>`;
 

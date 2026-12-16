@@ -217,6 +217,20 @@
    "slug": "park6",
    "city": "Cody",
    "url": "https://www.applitrack.com/park6/onlineapp/"
+  },
+  {
+   "state": "UT",
+   "name": "Tintic School District",
+   "slug": "tintic",
+   "city": "Eureka",
+   "url": "https://www.applitrack.com/tintic/onlineapp/default.aspx?all=1"
+  },
+  {
+   "state": "UT",
+   "name": "Washington County School District",
+   "slug": "washk12",
+   "city": "St. George",
+   "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false"
   }
  ],
  "other_boards": [
@@ -232,31 +246,38 @@
    "url": "https://careers.nafme.org/jobs/"
   },
   {
-   "name": "Teach Music Job Bank (national)",
-   "url": "https://jobs.teachmusic.org/"
-  },
-  {
-   "name": "Colorado Bandmasters Association job postings",
-   "url": "https://www.coloradobandmasters.org/job-postings"
-  },
-  {
-   "name": "Colorado statewide educator job boards (CDE)",
-   "url": "https://ed.cde.state.co.us/educatortalent/coloradoteachingjobs"
-  },
-  {
-   "name": "Teach Utah (USBE)",
-   "url": "https://schools.utah.gov/teachutah/"
-  },
-  {
-   "name": "Idaho State Dept. of Education job openings",
-   "url": "https://sde.idaho.gov/job-openings"
-  },
-  {
    "name": "Jeffco Public Schools",
    "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3",
    "state": "CO",
    "city": "Golden / Lakewood",
    "district": true
+  },
+  {
+   "state": "UT",
+   "city": "Ogden (statewide campuses)",
+   "district": true,
+   "name": "Utah Schools for the Deaf and the Blind",
+   "url": "https://www.usdb.org/about/jobs/"
+  },
+  {
+   "name": "SchoolSpring music search (nationwide)",
+   "url": "https://www.schoolspring.com/jobs?keyword=music"
+  },
+  {
+   "name": "CASE Job Center (Colorado school leadership jobs)",
+   "url": "https://www.co-case.org/networking/opening_search.asp"
+  },
+  {
+   "name": "Connecting Colorado job search (state workforce site)",
+   "url": "https://www.connectingcolorado.com/"
+  },
+  {
+   "name": "K12JobSpot (many Frontline districts nationwide)",
+   "url": "https://www.k12jobspot.com/"
+  },
+  {
+   "name": "TEACH Colorado district job boards",
+   "url": "https://colorado.teach.org/teach-without-license#jobs"
   }
  ],
  "music_boards": [
@@ -277,6 +298,19 @@
    "name": "SchoolSpring (many smaller districts and charter schools in all six states)",
    "scraper": "schoolspring",
    "url": "https://www.schoolspring.com/jobs?keyword=music"
+  },
+  {
+   "state": "CO",
+   "name": "Colorado Bandmasters Association job postings",
+   "scraper": "cba",
+   "url": "https://www.coloradobandmasters.org/job-postings"
+  },
+  {
+   "state": "CO",
+   "name": "Colorado Rural Education Collaborative job board",
+   "scraper": "squarespace",
+   "feed": "https://www.generationschools.org/job-board",
+   "url": "https://www.generationschools.org/job-board"
   }
  ],
  "other_districts": [
@@ -336,6 +370,29 @@
    "scraper": "wspace",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "city": "Albuquerque"
+  },
+  {
+   "state": "UT",
+   "name": "Weber School District",
+   "scraper": "schoolspring_domain",
+   "domain": "wsd.schoolspring.com",
+   "city": "Ogden",
+   "url": "https://wsd.schoolspring.com/"
+  },
+  {
+   "state": "UT",
+   "name": "Wasatch County School District",
+   "scraper": "rss",
+   "feed": "https://ap1.erplinq.com/wasatch/search_rss.php",
+   "city": "Heber City",
+   "url": "https://wasatch.edu/employment/"
+  },
+  {
+   "state": "UT",
+   "name": "Wayne School District",
+   "scraper": "page_watch",
+   "city": "Bicknell / Loa",
+   "url": "https://www.waynesd.org/district/employment-opportunities.html"
   }
  ]
 }

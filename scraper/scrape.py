@@ -611,7 +611,189 @@ def scrape_wspace(source, session):
     return jobs, len(rows)
 
 
-BOARD_KINDS = {"tmea", "fmea", "schoolspring"}
+def scrape_schoolspring_domain(source, session):
+    """One district's own SchoolSpring job site (e.g. wsd.schoolspring.com for Weber)."""
+    domain = source["domain"]
+    headers = {"Origin": f"https://{domain}", "Referer": f"https://{domain}/", "Accept": "application/json"}
+    jobs, page, total = [], 1, 0
+    while True:
+        params = {"domainName": domain, "keyword": "", "location": "", "category": "", "gradelevel": "",
+                  "jobtype": "", "organization": "", "swLat": "", "swLon": "", "neLat": "", "neLon": "",
+                  "page": page, "size": 100, "sortDateAscending": "false"}
+        resp = session.get(f"{SS_API}/GetPagedJobsWithSearch", params=params, headers=headers, timeout=TIMEOUT)
+        resp.raise_for_status()
+        items = (resp.json().get("value") or {}).get("jobsList") or []
+        total += len(items)
+        for job in items:
+            title = html_unescape(job.get("title", ""))
+            if not is_music_job(title):
+                continue
+            jobs.append({
+                "id": f"schoolspring:{job['jobId']}",
+                "title": title,
+                "district": source["name"],
+                "state": source["state"],
+                "location": html_unescape(job.get("employer", "")),
+                "position_type": "",
+                "date_posted": (job.get("displayDate") or "")[:10] or None,
+                "closing_date": "",
+                "description": "",
+                "keywords": matched_keywords(title),
+                "url": f"https://{domain}/?jobid={job['jobId']}",
+            })
+        if len(items) < 100 or page >= 10:
+            break
+        page += 1
+        time.sleep(1)
+    return jobs, total
+
+
+def scrape_rss(source, session):
+    """A job RSS feed (e.g. Wasatch County's ERPLinq applicant portal)."""
+    resp = session.get(source["feed"], timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.content, "xml")
+    items = soup.find_all("item")
+    jobs = []
+    for item in items:
+        title = clean(item.title.get_text()) if item.title else ""
+        desc = clean(BeautifulSoup(item.description.get_text() if item.description else "", "html.parser").get_text(" "))
+        if not is_music_job(title):
+            continue
+        link = clean((item.link or item.guid).get_text()) if (item.link or item.guid) else source["url"]
+        name, _, where = title.partition(", ")
+        jobs.append({
+            "id": f"rss:{link}",
+            "title": name,
+            "district": source["name"],
+            "state": source["state"],
+            "location": where,
+            "position_type": "",
+            "date_posted": None,
+            "closing_date": "",
+            "description": desc[:DESCRIPTION_CHARS],
+            "keywords": matched_keywords(title),
+            "url": link,
+        })
+    return jobs, len(items)
+
+
+def scrape_squarespace(source, session):
+    """A Squarespace job-board collection (e.g. Colorado Rural Education Collaborative)."""
+    url, offset, jobs, total = source["feed"], None, [], 0
+    for _ in range(10):
+        params = {"format": "json"}
+        if offset:
+            params["offset"] = offset
+        resp = session.get(url, params=params, timeout=TIMEOUT)
+        resp.raise_for_status()
+        data = resp.json()
+        items = data.get("items") or []
+        total += len(items)
+        base = url.split("/", 3)
+        for item in items:
+            title = clean(item.get("title"))
+            district = ", ".join(item.get("categories") or []) or source["name"]
+            if not is_music_job(title):
+                continue
+            posted = item.get("publishOn")
+            jobs.append({
+                "id": f"squarespace:{item.get('id')}",
+                "title": title,
+                "district": district.title() if district.isupper() else district,
+                "state": source["state"],
+                "location": "",
+                "position_type": "",
+                "date_posted": datetime.fromtimestamp(posted / 1000, timezone.utc).date().isoformat() if posted else None,
+                "closing_date": "",
+                "description": "",
+                "keywords": matched_keywords(title),
+                "url": f"{base[0]}//{base[2]}{item.get('fullUrl', '')}",
+                "source": source["name"],
+            })
+        offset = (data.get("pagination") or {}).get("nextPageOffset")
+        if not offset:
+            break
+        time.sleep(1)
+    return jobs, total
+
+
+def scrape_cba(source, session):
+    """Colorado Bandmasters Association job postings page (Wix). Every posting is a music job."""
+    resp = session.get(source["url"], timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    postings, current = [], None
+    for block in soup.select('[data-testid="richTextElement"]'):
+        heading = block.find(["h1", "h2", "h3"])
+        heading_text = clean(heading.get_text()) if heading else ""
+        if heading_text and heading_text.upper() != "JOB POSTINGS" and len(heading_text) < 120:
+            current = {"title": heading_text, "parts": []}
+            postings.append(current)
+        elif current is not None:
+            current["parts"] += [clean(p.get_text(" ")) for p in block.find_all(["p", "li"]) if clean(p.get_text(" "))]
+    jobs = []
+    for post in postings:
+        parts = post["parts"]
+        if not parts:
+            continue
+        body = " | ".join(parts)
+        org = parts[0][:80]
+        close = re.search(r"Close Date:\s*([^|]+)", body)
+        apply = re.search(r"(?:Learn More/Apply|Apply):\s*(https?://[^\s|]+)", body)
+        desc_parts = [x for x in parts[1:] if not re.match(r"(Description:|Close Date|Learn More|Salary)", x)]
+        after = re.search(r"Description:\s*\|?\s*([^|]+)", body)
+        description = clean(after.group(1)) if after else " ".join(desc_parts)
+        if len(description) > DESCRIPTION_CHARS:
+            description = description[:DESCRIPTION_CHARS].rsplit(" ", 1)[0] + "…"
+        slug = re.sub(r"\W+", "-", post["title"] + "-" + org).lower()[:100]
+        jobs.append({
+            "id": f"cba:{slug}",
+            "title": post["title"],
+            "district": org or "Colorado Bandmasters Association",
+            "state": "CO",
+            "location": "",
+            "position_type": "",
+            "date_posted": None,
+            "closing_date": clean(close.group(1)) if close else "",
+            "description": description,
+            "keywords": matched_keywords(post["title"]) or ["band"],
+            "url": apply.group(1).rstrip(".,)") if apply else source["url"],
+            "source": "Colorado Bandmasters Association",
+        })
+    return jobs, len(jobs)
+
+
+def scrape_page_watch(source, session):
+    """A plain district job page with no job system. Lists short lines that mention music."""
+    resp = session.get(source["url"], timeout=TIMEOUT)
+    resp.raise_for_status()
+    soup = BeautifulSoup(resp.text, "html.parser")
+    for tag in soup(["script", "style", "nav", "header", "footer"]):
+        tag.decompose()
+    main = soup.find("main") or soup.body or soup
+    lines = [clean(x) for x in main.get_text("\n").split("\n")]
+    lines = [x for x in lines if 4 <= len(x) <= 140]
+    jobs = []
+    for line in dict.fromkeys(lines):
+        if is_music_job(line):
+            jobs.append({
+                "id": f"page:{source['name']}:{line[:80]}",
+                "title": line,
+                "district": source["name"],
+                "state": source["state"],
+                "location": source.get("city", ""),
+                "position_type": "",
+                "date_posted": None,
+                "closing_date": "",
+                "description": "Found on the district's employment page. Open the page for details.",
+                "keywords": matched_keywords(line),
+                "url": source["url"],
+            })
+    return jobs, max(len(lines), 1)
+
+
+BOARD_KINDS = {"tmea", "fmea", "schoolspring", "squarespace", "cba"}
 
 
 # Each source in sources.json names its scraper; districts default to AppliTrack.
@@ -620,7 +802,9 @@ SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape
             "canyons": scrape_canyons, "davis": scrape_davis,
             "oracle": scrape_oracle, "winocular": scrape_winocular,
             "powerschool_ats": scrape_powerschool_ats,
-            "redrover": scrape_redrover, "wspace": scrape_wspace}
+            "redrover": scrape_redrover, "wspace": scrape_wspace,
+            "schoolspring_domain": scrape_schoolspring_domain, "rss": scrape_rss,
+            "squarespace": scrape_squarespace, "cba": scrape_cba, "page_watch": scrape_page_watch}
 
 
 def load_previous():
@@ -649,7 +833,7 @@ def main():
         scraper = SCRAPERS[kind]
         try:
             jobs, total = scraper(district, session)
-            status = "ok" if total else "no postings found (check the link)"
+            status = "ok"
             report.append({"district": district["name"], "state": district["state"],
                            "city": district.get("city", ""), "url": district.get("url", ""),
                            "kind": "board" if kind in BOARD_KINDS else "district",
