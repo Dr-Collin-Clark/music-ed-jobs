@@ -611,6 +611,9 @@ def scrape_wspace(source, session):
     return jobs, len(rows)
 
 
+BOARD_KINDS = {"tmea", "fmea", "schoolspring"}
+
+
 # Each source in sources.json names its scraper; districts default to AppliTrack.
 SCRAPERS = {"applitrack": scrape_applitrack, "tmea": scrape_tmea, "fmea": scrape_fmea,
             "schoolspring": scrape_schoolspring, "taleo": scrape_taleo,
@@ -648,10 +651,14 @@ def main():
             jobs, total = scraper(district, session)
             status = "ok" if total else "no postings found (check the link)"
             report.append({"district": district["name"], "state": district["state"],
+                           "city": district.get("city", ""), "url": district.get("url", ""),
+                           "kind": "board" if kind in BOARD_KINDS else "district",
                            "postings": total, "music": len(jobs), "status": status})
             all_jobs.extend(jobs)
         except Exception as exc:  # keep going if one district fails
             report.append({"district": district["name"], "state": district["state"],
+                           "city": district.get("city", ""), "url": district.get("url", ""),
+                           "kind": "board" if kind in BOARD_KINDS else "district",
                            "postings": 0, "music": 0, "status": f"error: {exc}"})
         time.sleep(1)  # be polite to district servers
 

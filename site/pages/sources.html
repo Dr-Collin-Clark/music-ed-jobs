@@ -1,0 +1,54 @@
+<!-- title: Where Jobs Come From -->
+<!-- nav: jobs -->
+
+<main class="wrap">
+  <header class="page-head">
+    <p class="eyebrow">Job Board</p>
+    <h1>Where jobs come from</h1>
+    <p class="lede">The <a href="jobs.html">job board</a> checks the sites below every day and keeps any posting that mentions music, band, choir, orchestra, jazz, mariachi, strings, guitar, piano or percussion. Districts are listed alphabetically within each state, with the nearest city or town and a link to the district's own job site.</p>
+    <div class="status"><span><strong>Checked automatically every day.</strong></span><span id="updated"></span></div>
+  </header>
+
+  <div class="callout red">Many districts aren't on this list yet. If a district you care about is missing, search its website for "employment" or "careers," and tell your professor so it can be added.</div>
+
+  <div id="states"></div>
+
+  <section class="state-block">
+    <h2>Music and multi-district job boards</h2>
+    <table class="districts"><thead><tr><th>Job board</th><th>Covers</th><th>Status</th></tr></thead><tbody id="boards"></tbody></table>
+  </section>
+
+  <section class="state-block">
+    <h2>Worth checking by hand <small>not read automatically</small></h2>
+    <ul id="links"></ul>
+  </section>
+</main>
+
+<script>
+const NAMES = { UT: "Utah", NV: "Nevada", NM: "New Mexico", CO: "Colorado", WY: "Wyoming", ID: "Idaho" };
+const ORDER = ["UT", "NV", "NM", "CO", "WY", "ID"];
+const COVERS = { TX: "Texas", FL: "Florida", All: "All six states" };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const status = s => s.status === "ok" ? `<span class="ok">Working</span> · ${s.music} music job${s.music === 1 ? "" : "s"} now` : `<span class="warn">Not loading right now</span>`;
+
+fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  document.getElementById("updated").textContent = `Last updated ${new Date(d.updated).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}`;
+  const districts = (d.sources || []).filter(s => s.kind !== "board");
+  const manual = (d.other_boards || []).filter(b => b.district);
+  manual.forEach(b => districts.push({ district: b.name, state: b.state, city: b.city, url: b.url, manual: true }));
+  document.getElementById("states").innerHTML = ORDER.map(st => {
+    const rows = districts.filter(s => s.state === st).sort((a, b) => a.district.localeCompare(b.district));
+    if (!rows.length) return "";
+    return `<section class="state-block"><h2>${NAMES[st]} <small>${rows.length} district${rows.length === 1 ? "" : "s"}</small></h2>
+      <table class="districts"><thead><tr><th>District</th><th>Near</th><th>Job site</th><th>Status</th></tr></thead><tbody>
+      ${rows.map(s => `<tr><td>${esc(s.district)}</td><td>${esc(s.city)}</td>
+        <td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">Open job site</a>` : ""}</td>
+        <td>${s.manual ? `<span class="warn">Check by hand</span>` : status(s)}</td></tr>`).join("")}
+      </tbody></table></section>`;
+  }).join("");
+  document.getElementById("boards").innerHTML = (d.sources || []).filter(s => s.kind === "board").map(s =>
+    `<tr><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.district)}</a>` : esc(s.district)}</td><td>${COVERS[s.state] || esc(s.state)}</td><td>${status(s)}</td></tr>`).join("");
+  document.getElementById("links").innerHTML = (d.other_boards || []).filter(b => !b.district).map(b =>
+    `<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></li>`).join("");
+});
+</script>

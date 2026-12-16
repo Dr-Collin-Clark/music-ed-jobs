@@ -4,171 +4,228 @@
   {
    "state": "UT",
    "name": "Alpine School District",
-   "slug": "alpineschools"
+   "slug": "alpineschools",
+   "city": "American Fork",
+   "url": "https://www.applitrack.com/alpineschools/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Granite School District",
-   "slug": "graniteschools"
+   "slug": "graniteschools",
+   "city": "Salt Lake City",
+   "url": "https://www.applitrack.com/graniteschools/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Jordan School District",
-   "slug": "jordandistrict"
+   "slug": "jordandistrict",
+   "city": "West Jordan",
+   "url": "https://www.applitrack.com/jordandistrict/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Iron County School District",
-   "slug": "irondistrict"
+   "slug": "irondistrict",
+   "city": "Cedar City",
+   "url": "https://www.applitrack.com/irondistrict/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Tooele County School District",
-   "slug": "tooele"
+   "slug": "tooele",
+   "city": "Tooele",
+   "url": "https://www.applitrack.com/tooele/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Uintah School District",
-   "slug": "uintah"
+   "slug": "uintah",
+   "city": "Vernal",
+   "url": "https://www.applitrack.com/uintah/onlineapp/"
   },
   {
    "state": "UT",
    "name": "Grand County School District",
-   "slug": "grandschools"
+   "slug": "grandschools",
+   "city": "Moab",
+   "url": "https://www.applitrack.com/grandschools/onlineapp/"
   },
   {
    "state": "NV",
    "name": "Douglas County School District",
-   "slug": "dcsd"
+   "slug": "dcsd",
+   "city": "Minden",
+   "url": "https://www.applitrack.com/dcsd/onlineapp/"
   },
   {
    "state": "NV",
    "name": "Nye County School District",
-   "slug": "nye"
+   "slug": "nye",
+   "city": "Pahrump",
+   "url": "https://www.applitrack.com/nye/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Falcon School District 49",
-   "slug": "d49"
+   "slug": "d49",
+   "city": "Colorado Springs (Falcon)",
+   "url": "https://www.applitrack.com/d49/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Greeley-Evans School District 6",
-   "slug": "greeley"
+   "slug": "greeley",
+   "city": "Greeley",
+   "url": "https://www.applitrack.com/greeley/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Roaring Fork School District",
-   "slug": "rfsd"
+   "slug": "rfsd",
+   "city": "Glenwood Springs",
+   "url": "https://www.applitrack.com/rfsd/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Mapleton Public Schools",
-   "slug": "mapleton"
+   "slug": "mapleton",
+   "city": "Thornton",
+   "url": "https://www.applitrack.com/mapleton/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Moffat County School District",
-   "slug": "moffat"
+   "slug": "moffat",
+   "city": "Craig",
+   "url": "https://www.applitrack.com/moffat/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Pueblo School District 70",
-   "slug": "pueblo"
+   "slug": "pueblo",
+   "city": "Pueblo West",
+   "url": "https://www.applitrack.com/pueblo/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Thompson School District",
-   "slug": "thompson"
+   "slug": "thompson",
+   "city": "Loveland",
+   "url": "https://www.applitrack.com/thompson/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Steamboat Springs School District",
-   "slug": "sssd"
+   "slug": "sssd",
+   "city": "Steamboat Springs",
+   "url": "https://www.applitrack.com/sssd/onlineapp/"
   },
   {
    "state": "CO",
    "name": "27J Schools",
-   "slug": "brighton"
+   "slug": "brighton",
+   "city": "Brighton",
+   "url": "https://www.applitrack.com/brighton/onlineapp/"
   },
   {
    "state": "CO",
    "name": "Garfield County School District 16",
-   "slug": "garco"
+   "slug": "garco",
+   "city": "Parachute",
+   "url": "https://www.applitrack.com/garco/onlineapp/"
   },
   {
    "state": "ID",
    "name": "Bonneville Joint School District 93",
-   "slug": "bonneville"
+   "slug": "bonneville",
+   "city": "Idaho Falls",
+   "url": "https://www.applitrack.com/bonneville/onlineapp/"
   },
   {
    "state": "ID",
    "name": "Lakeland Joint School District 272",
-   "slug": "lakeland272"
+   "slug": "lakeland272",
+   "city": "Rathdrum",
+   "url": "https://www.applitrack.com/lakeland272/onlineapp/"
   },
   {
    "state": "ID",
    "name": "West Bonner County School District",
-   "slug": "westbonner"
+   "slug": "westbonner",
+   "city": "Priest River",
+   "url": "https://www.applitrack.com/westbonner/onlineapp/"
   },
   {
    "state": "ID",
    "name": "Idaho Falls School District 91",
-   "slug": "d91"
+   "slug": "d91",
+   "city": "Idaho Falls",
+   "url": "https://www.applitrack.com/d91/onlineapp/"
   },
   {
    "state": "NM",
    "name": "Carlsbad Municipal Schools",
-   "slug": "ccsdnm"
+   "slug": "ccsdnm",
+   "city": "Carlsbad",
+   "url": "https://www.applitrack.com/ccsdnm/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Uinta County School District 1",
-   "slug": "uinta"
+   "slug": "uinta",
+   "city": "Evanston",
+   "url": "https://www.applitrack.com/uinta/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Sweetwater County School District 1",
-   "slug": "sweetwater"
+   "slug": "sweetwater",
+   "city": "Rock Springs",
+   "url": "https://www.applitrack.com/sweetwater/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Sheridan County School District 1",
-   "slug": "sheridanwy"
+   "slug": "sheridanwy",
+   "city": "Ranchester",
+   "url": "https://www.applitrack.com/sheridanwy/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Fremont County School District 1",
-   "slug": "fremontwy"
+   "slug": "fremontwy",
+   "city": "Lander",
+   "url": "https://www.applitrack.com/fremontwy/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Big Horn County School District 2",
-   "slug": "bgh2"
+   "slug": "bgh2",
+   "city": "Lovell",
+   "url": "https://www.applitrack.com/bgh2/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Park County School District 1",
-   "slug": "park1"
+   "slug": "park1",
+   "city": "Powell",
+   "url": "https://www.applitrack.com/park1/onlineapp/"
   },
   {
    "state": "WY",
    "name": "Park County School District 6",
-   "slug": "park6"
+   "slug": "park6",
+   "city": "Cody",
+   "url": "https://www.applitrack.com/park6/onlineapp/"
   }
  ],
  "other_boards": [
   {
-   "name": "TMEA Job Vacancy Search (Texas)",
-   "url": "https://www.tmea.org/jobs/search/"
-  },
-  {
-   "name": "FMEA Music Education Job Bank (Florida)",
-   "url": "https://flmusiced.org/FLmusicApps/JobBank/"
-  },
-  {
-   "name": "Washoe County School District job board (Reno, Nevada)",
-   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845"
+   "name": "Washoe County School District",
+   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845",
+   "state": "NV",
+   "city": "Reno",
+   "district": true
   },
   {
    "name": "NAfME Career Center (national)",
@@ -195,29 +252,31 @@
    "url": "https://sde.idaho.gov/job-openings"
   },
   {
-   "name": "SchoolSpring music teacher jobs",
-   "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
-  },
-  {
-   "name": "Jeffco Public Schools job search (Colorado)",
-   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3"
+   "name": "Jeffco Public Schools",
+   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3",
+   "state": "CO",
+   "city": "Golden / Lakewood",
+   "district": true
   }
  ],
  "music_boards": [
   {
    "state": "TX",
    "name": "TMEA Job Vacancy Board (Texas)",
-   "scraper": "tmea"
+   "scraper": "tmea",
+   "url": "https://www.tmea.org/jobs/search/"
   },
   {
    "state": "FL",
    "name": "FMEA Music Education Job Bank (Florida)",
-   "scraper": "fmea"
+   "scraper": "fmea",
+   "url": "https://flmusiced.org/FLmusicApps/JobBank/"
   },
   {
    "state": "All",
-   "name": "SchoolSpring search (UT, NV, NM, CO, WY, ID)",
-   "scraper": "schoolspring"
+   "name": "SchoolSpring (many smaller districts and charter schools in all six states)",
+   "scraper": "schoolspring",
+   "url": "https://www.schoolspring.com/jobs?keyword=music"
   }
  ],
  "other_districts": [
@@ -227,17 +286,23 @@
    "scraper": "taleo",
    "host": "ccsd.taleo.net",
    "section": "2",
-   "portal": "10100010147"
+   "portal": "10100010147",
+   "city": "Las Vegas",
+   "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en"
   },
   {
    "state": "UT",
    "name": "Canyons School District",
-   "scraper": "canyons"
+   "scraper": "canyons",
+   "city": "Sandy",
+   "url": "https://jobs.canyonsdistrict.org/hr/home.cfm"
   },
   {
    "state": "UT",
    "name": "Davis School District",
-   "scraper": "davis"
+   "scraper": "davis",
+   "city": "Farmington",
+   "url": "https://dsdjobs.net/announcements"
   },
   {
    "state": "CO",
@@ -245,26 +310,32 @@
    "scraper": "oracle",
    "api_host": "esgj.fa.us2.oraclecloud.com",
    "site": "CX_1001",
-   "site_url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001"
+   "site_url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001",
+   "city": "Denver",
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/"
   },
   {
    "state": "ID",
    "name": "Boise School District",
    "scraper": "winocular",
-   "url": "https://jobs1.boiseschools.org/winocular/jobs/Jobpost.exe",
-   "public_url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe"
+   "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
+   "public_url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
+   "city": "Boise"
   },
   {
    "state": "ID",
    "name": "West Ada School District",
    "scraper": "redrover",
-   "org": "wasd"
+   "org": "wasd",
+   "city": "Meridian",
+   "url": "https://jobs.redroverk12.com/org/wasd"
   },
   {
    "state": "NM",
    "name": "Albuquerque Public Schools",
    "scraper": "wspace",
-   "url": "https://hrd.aps.edu/workspace/wSpace.exe"
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "city": "Albuquerque"
   }
  ]
 }

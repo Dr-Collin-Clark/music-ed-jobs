@@ -1,14 +1,13 @@
-# Dr. Clark's Music Education Job Board
+# Music Education Graduate Resources
 
-A job board that checks school districts in Utah, Nevada, New Mexico, Colorado, Wyoming
-and Idaho every day for music, band, choir, orchestra and jazz openings.
+A small website for graduating music education students: a job board that checks school
+districts in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho (plus the TMEA and FMEA
+music job boards) every day, and guides for the job hunt timeline, emailing schools,
+resumes, cover letters and interviews.
 
-- `scraper/sources.json`: the districts and extra job-board links. To add a district on
-  Frontline/AppliTrack, copy a line and change the name, state and slug (the word after
-  `applitrack.com/` in the district's job link).
-- `scraper/scrape.py`: does the daily check and writes `docs/jobs.json`.
-- `docs/index.html`: the page students visit (served by GitHub Pages from `docs/`).
-- `.github/workflows/daily.yml`: runs the check every morning. GitHub emails the repository
-  owner if a run fails. You can also run it by hand from the **Actions** tab.
-
-At the bottom of the page, "Districts checked" lists any district whose link stopped working.
+- `site/pages/*.html`: page content. Run `python site/build.py` to rebuild `docs/` with the shared header and footer.
+- `docs/`: the published site (GitHub Pages). `docs/style.css` holds the Utah Tech colors and layout.
+- `scraper/sources.json`: every district and job board checked, with nearest city and job-site link.
+  To add a district on Frontline/AppliTrack, copy a line and change the name, state, city and slug.
+- `scraper/scrape.py`: the daily check; writes `docs/jobs.json`.
+- `.github/workflows/daily.yml`: runs the check every morning. GitHub emails the owner if a run fails.

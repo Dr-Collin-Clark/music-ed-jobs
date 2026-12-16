@@ -3,139 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Clark's Music Education Job Board</title>
-<meta name="description" content="K-12 music, band, choir, orchestra and jazz teaching jobs in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho, updated daily.">
-<style>
-  :root {
-    --bg: #f7f5f0; --card: #ffffff; --ink: #1f2328; --muted: #5f6670;
-    --line: #e2ded5; --accent: #8a2be2; --accent-soft: #f1e8fb; --new: #0a7d4f;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #15171a; --card: #1e2125; --ink: #ecebe8; --muted: #a2a8b0;
-            --line: #2e3238; --accent: #b98cf0; --accent-soft: #2a2236; --new: #4cc38a; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { padding: 40px 20px 24px; max-width: 960px; margin: 0 auto; }
-  h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.3rem); letter-spacing: -0.02em; }
-  .sub { color: var(--muted); margin: 0; }
-  main { max-width: 960px; margin: 0 auto; padding: 0 20px 60px; }
-  .controls { position: sticky; top: 0; background: var(--bg); padding: 12px 0; z-index: 2;
-              display: flex; flex-wrap: wrap; gap: 8px; align-items: center; border-bottom: 1px solid var(--line); }
-  .controls input[type=search] { flex: 1 1 220px; padding: 9px 12px; border: 1px solid var(--line);
-              border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
-  .chip { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px;
-          padding: 6px 12px; font: inherit; font-size: .9rem; cursor: pointer; }
-  .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
-  select { padding: 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; }
-  .count { color: var(--muted); font-size: .95rem; margin: 16px 0 8px; }
-  .job { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 12px 0; }
-  .job h2 { font-size: 1.1rem; margin: 0 0 4px; }
-  .job h2 a { color: var(--ink); text-decoration: none; }
-  .job h2 a:hover { text-decoration: underline; }
-  .meta { color: var(--muted); font-size: .92rem; display: flex; flex-wrap: wrap; gap: 4px 14px; }
-  .desc { margin: 8px 0 0; font-size: .95rem; }
-  .tags { margin-top: 10px; display: flex; gap: 6px; flex-wrap: wrap; }
-  .tag { background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 2px 8px; font-size: .8rem; font-weight: 600; }
-  .badge-new { background: var(--new); color: #fff; border-radius: 6px; padding: 1px 7px; font-size: .75rem; font-weight: 700; margin-left: 6px; vertical-align: 2px; }
-  .apply { display: inline-block; margin-top: 10px; color: var(--accent); font-weight: 600; text-decoration: none; }
-  section.extra { margin-top: 40px; }
-  section.extra h2 { font-size: 1.15rem; }
-  section.extra ul { padding-left: 20px; }
-  section.extra a { color: var(--accent); }
-  details { margin-top: 24px; color: var(--muted); font-size: .9rem; }
-  details table { border-collapse: collapse; width: 100%; margin-top: 8px; }
-  details td, details th { text-align: left; padding: 4px 8px; border-bottom: 1px solid var(--line); }
-  .empty { padding: 30px; text-align: center; color: var(--muted); }
-  footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 20px; }
-</style>
+<title>Music Education Graduate Resources</title>
+<meta name="description" content="Resources for graduating music education students: a daily job board, job hunt timeline, and guides for emails, resumes, cover letters and interviews.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-<header>
-  <h1>Dr. Clark's Music Education Job Board</h1>
-  <p class="sub">K-12 music, band, choir, orchestra and jazz openings from school districts in Utah, Nevada, New Mexico, Colorado, Wyoming and Idaho. Also includes the TMEA (Texas) and FMEA (Florida) music job boards. Checked automatically every day.</p>
-  <p class="sub" id="updated"></p>
-</header>
-<main>
-  <div class="controls" role="search">
-    <input type="search" id="q" placeholder="Search title, district or city…" aria-label="Search jobs">
-    <div id="states"></div>
-    <select id="sort" aria-label="Sort">
-      <option value="posted">Newest posted</option>
-      <option value="seen">Newest found</option>
-      <option value="state">State, then district</option>
-    </select>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">Music Education <span>Graduate Resources</span></a>
+    <nav class="nav" aria-label="Site"><a href="index.html" aria-current=page>Home</a> <a href="jobs.html">Job Board</a> <a href="timeline.html">Job Hunt Timeline</a> <a href="reaching-out.html">Emailing Schools</a> <a href="resume.html">Resume</a> <a href="cover-letter.html">Cover Letter</a> <a href="interview.html">Interviews</a></nav>
   </div>
-  <p class="count" id="count"></p>
-  <div id="jobs"></div>
+</header>
+<div class="stripe"></div>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Utah Tech University · Music Education</p>
+    <h1>Music Education Graduate Resources</h1>
+    <p>Everything you need for your first teaching job search, all in one place: a job board that checks for openings every day, a realistic hiring timeline, and guides for emails, resumes, cover letters and interviews.</p>
+  </div>
+</section>
 
-  <section class="extra">
-    <h2>More music education job boards</h2>
-    <ul id="boards"></ul>
+<main class="wrap">
+  <nav class="bubbles" aria-label="Resources">
+    <a class="bubble" href="jobs.html"><span class="icon" aria-hidden="true">🎺</span><strong>Job Board</strong><small>Music openings, updated daily</small></a>
+    <a class="bubble" href="timeline.html"><span class="icon" aria-hidden="true">🗓️</span><strong>Job Hunt Timeline</strong><small>When jobs open and how hiring works</small></a>
+    <a class="bubble" href="reaching-out.html"><span class="icon" aria-hidden="true">✉️</span><strong>Emailing Schools</strong><small>Templates for principals and directors</small></a>
+    <a class="bubble" href="resume.html"><span class="icon" aria-hidden="true">📄</span><strong>Resume Guide</strong><small>Tips and full examples</small></a>
+    <a class="bubble" href="cover-letter.html"><span class="icon" aria-hidden="true">✍️</span><strong>Cover Letters</strong><small>Guide, examples and prompts</small></a>
+    <a class="bubble" href="interview.html"><span class="icon" aria-hidden="true">🎤</span><strong>Interview Prep</strong><small>Tips and practice questions</small></a>
+  </nav>
+
+  <section class="bio" aria-labelledby="bio-title">
+    <img src="https://music.utahtech.edu/wp-content/uploads/sites/28/2026/08/Collin_Clark_optimized.jpg" alt="Dr. Collin Clark" width="180" height="225">
+    <div>
+      <p class="eyebrow">About this site</p>
+      <h2 id="bio-title">Dr. Collin Clark</h2>
+      <p>Dr. Clark teaches music education at Utah Tech University. He holds bachelor's, master's and doctoral degrees in music education from Florida State University. Before graduate school he taught high school band, choir, piano and guitar in Jacksonville, Florida.</p>
+      <p>At Florida State he was an associate conductor for the FSU Bands, assisted with the Marching Chiefs, and supervised student teachers. As a research assistant he studied access to music education and analyzed large data sets. He has presented at CBDNA, FMEA and NAfME, and he loves community music, from wind symphonies to barbershop.</p>
+      <p>He built these resources to help graduating music educators find and land their first teaching job.</p>
+      <p><a href="https://music.utahtech.edu/collin-clark/">Faculty page</a></p>
+    </div>
   </section>
-
-  <details>
-    <summary>Districts and job boards checked</summary>
-    <table id="sources"><thead><tr><th>State</th><th>Source</th><th>Openings</th><th>Music</th><th>Status</th></tr></thead><tbody></tbody></table>
-  </details>
 </main>
-<footer>Always confirm details on the district's own posting before applying.</footer>
-
-<script>
-const STATES = ["All", "UT", "NV", "NM", "CO", "WY", "ID", "TX", "FL"];
-const NEW_DAYS = 7;
-let data = { jobs: [] }, activeState = "All";
-
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const fmt = iso => iso ? new Date(iso + "T12:00:00").toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" }) : "";
-const isNew = j => (Date.now() - new Date(j.first_seen + "T00:00:00")) / 864e5 <= NEW_DAYS;
-
-function renderStates() {
-  const box = document.getElementById("states");
-  box.innerHTML = STATES.map(s => `<button class="chip" aria-pressed="${s === activeState}" data-s="${s}">${s}</button>`).join(" ");
-  box.querySelectorAll("button").forEach(b => b.onclick = () => { activeState = b.dataset.s; renderStates(); render(); });
-}
-
-function render() {
-  const q = document.getElementById("q").value.trim().toLowerCase();
-  const sort = document.getElementById("sort").value;
-  let jobs = data.jobs.filter(j =>
-    (activeState === "All" || j.state === activeState) &&
-    (!q || [j.title, j.district, j.location, j.position_type, j.description].join(" ").toLowerCase().includes(q)));
-  const key = { posted: j => j.date_posted || j.first_seen, seen: j => j.first_seen };
-  if (sort === "state") jobs.sort((a, b) => (a.state + a.district).localeCompare(b.state + b.district));
-  else jobs.sort((a, b) => key[sort](b).localeCompare(key[sort](a)));
-
-  document.getElementById("count").textContent = `${jobs.length} opening${jobs.length === 1 ? "" : "s"}`;
-  document.getElementById("jobs").innerHTML = jobs.length ? jobs.map(j => `
-    <article class="job">
-      <h2><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${isNew(j) ? '<span class="badge-new">NEW</span>' : ""}</h2>
-      <div class="meta">
-        <span><strong>${esc(j.district)}</strong>, ${esc(j.state)}</span>
-        ${j.source ? `<span>via ${esc(j.source)}</span>` : ""}
-        ${j.location ? `<span>${esc(j.location)}</span>` : ""}
-        ${j.date_posted ? `<span>Posted ${fmt(j.date_posted)}</span>` : ""}
-        ${j.closing_date ? `<span>Closes: ${esc(j.closing_date.toLowerCase())}</span>` : ""}
-      </div>
-      ${j.description ? `<p class="desc">${esc(j.description)}</p>` : ""}
-      <div class="tags">${(j.keywords || []).map(k => `<span class="tag">${esc(k)}</span>`).join("")}</div>
-      <a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener">View posting →</a>
-    </article>`).join("") : `<div class="empty">No openings match right now. Try another state or check back tomorrow.</div>`;
-}
-
-fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
-  data = d;
-  const when = new Date(d.updated);
-  document.getElementById("updated").textContent = `Last updated ${when.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })}`;
-  document.getElementById("boards").innerHTML = (d.other_boards || []).map(b => `<li><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.name)}</a></li>`).join("");
-  document.querySelector("#sources tbody").innerHTML = (d.sources || []).map(s =>
-    `<tr><td>${esc(s.state)}</td><td>${esc(s.district)}</td><td>${s.postings}</td><td>${s.music}</td><td>${esc(s.status)}</td></tr>`).join("");
-  renderStates(); render();
-}).catch(() => { document.getElementById("jobs").innerHTML = '<div class="empty">Could not load the job list.</div>'; });
-
-document.getElementById("q").addEventListener("input", render);
-document.getElementById("sort").addEventListener("change", render);
-</script>
+<footer class="site">
+  <div class="wrap">
+    <span>Made by Utah Tech University music education faculty for graduating music teachers. Not an official university publication.</span>
+    <span><a href="jobs.html">Job Board</a> · <a href="sources.html">Where jobs come from</a></span>
+  </div>
+</footer>
 </body>
 </html>
