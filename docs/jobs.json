@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:42+00:00",
+ "updated": "2026-12-16T12:41+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -221,22 +221,6 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36615",
    "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "applitrack:thompson:14174",
-   "title": "Elementary Music Teacher (part time 40%)",
-   "district": "Thompson School District",
-   "state": "CO",
-   "location": "BF Kitchen Elementary",
-   "position_type": "Elementary School Teaching/Music",
-   "date_posted": "2026-12-09",
-   "closing_date": "12/15/2026",
-   "description": "This is a part-time, temporary position. Please see attached job description for more information. Salary: View the 26/27 Licensed Salary Schedule B Benefits: Benefits included for licensed positions .50 FTE and higher: Health Insurance, life insurance, PERA Retirement, paid\u2026",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://www.applitrack.com/thompson/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=14174&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
    "first_seen": "2026-12-15"
   },
   {
@@ -1835,8 +1819,8 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 52,
-   "music": 1,
+   "postings": 49,
+   "music": 0,
    "status": "ok"
   },
   {
@@ -1875,7 +1859,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 19,
+   "postings": 17,
    "music": 0,
    "status": "ok"
   },
@@ -2005,7 +1989,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 23,
+   "postings": 18,
    "music": 0,
    "status": "ok"
   },
@@ -2035,7 +2019,7 @@
    "city": "Farmington",
    "url": "https://dsdjobs.net/announcements",
    "kind": "district",
-   "postings": 90,
+   "postings": 85,
    "music": 0,
    "status": "ok"
   },
@@ -2065,7 +2049,7 @@
    "city": "Meridian",
    "url": "https://jobs.redroverk12.com/org/wasd",
    "kind": "district",
-   "postings": 183,
+   "postings": 167,
    "music": 0,
    "status": "ok"
   },
@@ -2085,7 +2069,7 @@
    "city": "Ogden",
    "url": "https://wsd.schoolspring.com/",
    "kind": "district",
-   "postings": 118,
+   "postings": 117,
    "music": 1,
    "status": "ok"
   },
