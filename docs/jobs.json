@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:04+00:00",
+ "updated": "2026-12-16T00:58+00:00",
  "jobs": [
   {
    "id": "tmea:36619",
@@ -473,7 +473,7 @@
    "keywords": [
     "musical"
    ],
-   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
    "first_seen": "2026-12-15"
   },
   {
@@ -810,7 +810,7 @@
    "keywords": [
     "choir"
    ],
-   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
    "first_seen": "2026-12-15"
   },
   {
@@ -1012,7 +1012,7 @@
    "keywords": [
     "music"
    ],
-   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
    "first_seen": "2026-12-15"
   },
   {
@@ -1579,16 +1579,11 @@
  ],
  "other_boards": [
   {
-   "name": "TMEA Job Vacancy Search (Texas)",
-   "url": "https://www.tmea.org/jobs/search/"
-  },
-  {
-   "name": "FMEA Music Education Job Bank (Florida)",
-   "url": "https://flmusiced.org/FLmusicApps/JobBank/"
-  },
-  {
-   "name": "Washoe County School District job board (Reno, Nevada)",
-   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845"
+   "name": "Washoe County School District",
+   "url": "https://washoe.atenterprise.powerschool.com/ats/job_board?APPLICANT_TYPE_ID=00000001&COMPANY_ID=00004845",
+   "state": "NV",
+   "city": "Reno",
+   "district": true
   },
   {
    "name": "NAfME Career Center (national)",
@@ -1615,18 +1610,20 @@
    "url": "https://sde.idaho.gov/job-openings"
   },
   {
-   "name": "SchoolSpring music teacher jobs",
-   "url": "https://www.schoolspring.com/find/music-teacher-jobs/"
-  },
-  {
-   "name": "Jeffco Public Schools job search (Colorado)",
-   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3"
+   "name": "Jeffco Public Schools",
+   "url": "https://careers.jeffco.k12.co.us/psc/careers/EMPLOYEE/APPLICANT/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?FOCUS=Applicant&SiteId=3",
+   "state": "CO",
+   "city": "Golden / Lakewood",
+   "district": true
   }
  ],
  "sources": [
   {
    "district": "Alpine School District",
    "state": "UT",
+   "city": "American Fork",
+   "url": "https://www.applitrack.com/alpineschools/onlineapp/",
+   "kind": "district",
    "postings": 102,
    "music": 0,
    "status": "ok"
@@ -1634,6 +1631,9 @@
   {
    "district": "Granite School District",
    "state": "UT",
+   "city": "Salt Lake City",
+   "url": "https://www.applitrack.com/graniteschools/onlineapp/",
+   "kind": "district",
    "postings": 38,
    "music": 2,
    "status": "ok"
@@ -1641,6 +1641,9 @@
   {
    "district": "Jordan School District",
    "state": "UT",
+   "city": "West Jordan",
+   "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
+   "kind": "district",
    "postings": 164,
    "music": 1,
    "status": "ok"
@@ -1648,6 +1651,9 @@
   {
    "district": "Iron County School District",
    "state": "UT",
+   "city": "Cedar City",
+   "url": "https://www.applitrack.com/irondistrict/onlineapp/",
+   "kind": "district",
    "postings": 32,
    "music": 0,
    "status": "ok"
@@ -1655,6 +1661,9 @@
   {
    "district": "Tooele County School District",
    "state": "UT",
+   "city": "Tooele",
+   "url": "https://www.applitrack.com/tooele/onlineapp/",
+   "kind": "district",
    "postings": 81,
    "music": 0,
    "status": "ok"
@@ -1662,6 +1671,9 @@
   {
    "district": "Uintah School District",
    "state": "UT",
+   "city": "Vernal",
+   "url": "https://www.applitrack.com/uintah/onlineapp/",
+   "kind": "district",
    "postings": 17,
    "music": 0,
    "status": "ok"
@@ -1669,6 +1681,9 @@
   {
    "district": "Grand County School District",
    "state": "UT",
+   "city": "Moab",
+   "url": "https://www.applitrack.com/grandschools/onlineapp/",
+   "kind": "district",
    "postings": 12,
    "music": 0,
    "status": "ok"
@@ -1676,6 +1691,9 @@
   {
    "district": "Douglas County School District",
    "state": "NV",
+   "city": "Minden",
+   "url": "https://www.applitrack.com/dcsd/onlineapp/",
+   "kind": "district",
    "postings": 30,
    "music": 0,
    "status": "ok"
@@ -1683,6 +1701,9 @@
   {
    "district": "Nye County School District",
    "state": "NV",
+   "city": "Pahrump",
+   "url": "https://www.applitrack.com/nye/onlineapp/",
+   "kind": "district",
    "postings": 39,
    "music": 0,
    "status": "ok"
@@ -1690,6 +1711,9 @@
   {
    "district": "Falcon School District 49",
    "state": "CO",
+   "city": "Colorado Springs (Falcon)",
+   "url": "https://www.applitrack.com/d49/onlineapp/",
+   "kind": "district",
    "postings": 71,
    "music": 0,
    "status": "ok"
@@ -1697,6 +1721,9 @@
   {
    "district": "Greeley-Evans School District 6",
    "state": "CO",
+   "city": "Greeley",
+   "url": "https://www.applitrack.com/greeley/onlineapp/",
+   "kind": "district",
    "postings": 82,
    "music": 1,
    "status": "ok"
@@ -1704,6 +1731,9 @@
   {
    "district": "Roaring Fork School District",
    "state": "CO",
+   "city": "Glenwood Springs",
+   "url": "https://www.applitrack.com/rfsd/onlineapp/",
+   "kind": "district",
    "postings": 32,
    "music": 0,
    "status": "ok"
@@ -1711,6 +1741,9 @@
   {
    "district": "Mapleton Public Schools",
    "state": "CO",
+   "city": "Thornton",
+   "url": "https://www.applitrack.com/mapleton/onlineapp/",
+   "kind": "district",
    "postings": 9,
    "music": 0,
    "status": "ok"
@@ -1718,6 +1751,9 @@
   {
    "district": "Moffat County School District",
    "state": "CO",
+   "city": "Craig",
+   "url": "https://www.applitrack.com/moffat/onlineapp/",
+   "kind": "district",
    "postings": 27,
    "music": 0,
    "status": "ok"
@@ -1725,6 +1761,9 @@
   {
    "district": "Pueblo School District 70",
    "state": "CO",
+   "city": "Pueblo West",
+   "url": "https://www.applitrack.com/pueblo/onlineapp/",
+   "kind": "district",
    "postings": 50,
    "music": 0,
    "status": "ok"
@@ -1732,6 +1771,9 @@
   {
    "district": "Thompson School District",
    "state": "CO",
+   "city": "Loveland",
+   "url": "https://www.applitrack.com/thompson/onlineapp/",
+   "kind": "district",
    "postings": 52,
    "music": 1,
    "status": "ok"
@@ -1739,6 +1781,9 @@
   {
    "district": "Steamboat Springs School District",
    "state": "CO",
+   "city": "Steamboat Springs",
+   "url": "https://www.applitrack.com/sssd/onlineapp/",
+   "kind": "district",
    "postings": 25,
    "music": 0,
    "status": "ok"
@@ -1746,6 +1791,9 @@
   {
    "district": "27J Schools",
    "state": "CO",
+   "city": "Brighton",
+   "url": "https://www.applitrack.com/brighton/onlineapp/",
+   "kind": "district",
    "postings": 44,
    "music": 1,
    "status": "ok"
@@ -1753,6 +1801,9 @@
   {
    "district": "Garfield County School District 16",
    "state": "CO",
+   "city": "Parachute",
+   "url": "https://www.applitrack.com/garco/onlineapp/",
+   "kind": "district",
    "postings": 24,
    "music": 0,
    "status": "ok"
@@ -1760,6 +1811,9 @@
   {
    "district": "Bonneville Joint School District 93",
    "state": "ID",
+   "city": "Idaho Falls",
+   "url": "https://www.applitrack.com/bonneville/onlineapp/",
+   "kind": "district",
    "postings": 19,
    "music": 0,
    "status": "ok"
@@ -1767,6 +1821,9 @@
   {
    "district": "Lakeland Joint School District 272",
    "state": "ID",
+   "city": "Rathdrum",
+   "url": "https://www.applitrack.com/lakeland272/onlineapp/",
+   "kind": "district",
    "postings": 29,
    "music": 0,
    "status": "ok"
@@ -1774,6 +1831,9 @@
   {
    "district": "West Bonner County School District",
    "state": "ID",
+   "city": "Priest River",
+   "url": "https://www.applitrack.com/westbonner/onlineapp/",
+   "kind": "district",
    "postings": 3,
    "music": 0,
    "status": "ok"
@@ -1781,6 +1841,9 @@
   {
    "district": "Idaho Falls School District 91",
    "state": "ID",
+   "city": "Idaho Falls",
+   "url": "https://www.applitrack.com/d91/onlineapp/",
+   "kind": "district",
    "postings": 19,
    "music": 0,
    "status": "ok"
@@ -1788,6 +1851,9 @@
   {
    "district": "Carlsbad Municipal Schools",
    "state": "NM",
+   "city": "Carlsbad",
+   "url": "https://www.applitrack.com/ccsdnm/onlineapp/",
+   "kind": "district",
    "postings": 33,
    "music": 0,
    "status": "ok"
@@ -1795,6 +1861,9 @@
   {
    "district": "Uinta County School District 1",
    "state": "WY",
+   "city": "Evanston",
+   "url": "https://www.applitrack.com/uinta/onlineapp/",
+   "kind": "district",
    "postings": 5,
    "music": 0,
    "status": "ok"
@@ -1802,6 +1871,9 @@
   {
    "district": "Sweetwater County School District 1",
    "state": "WY",
+   "city": "Rock Springs",
+   "url": "https://www.applitrack.com/sweetwater/onlineapp/",
+   "kind": "district",
    "postings": 73,
    "music": 2,
    "status": "ok"
@@ -1809,6 +1881,9 @@
   {
    "district": "Sheridan County School District 1",
    "state": "WY",
+   "city": "Ranchester",
+   "url": "https://www.applitrack.com/sheridanwy/onlineapp/",
+   "kind": "district",
    "postings": 11,
    "music": 0,
    "status": "ok"
@@ -1816,6 +1891,9 @@
   {
    "district": "Fremont County School District 1",
    "state": "WY",
+   "city": "Lander",
+   "url": "https://www.applitrack.com/fremontwy/onlineapp/",
+   "kind": "district",
    "postings": 11,
    "music": 0,
    "status": "ok"
@@ -1823,6 +1901,9 @@
   {
    "district": "Big Horn County School District 2",
    "state": "WY",
+   "city": "Lovell",
+   "url": "https://www.applitrack.com/bgh2/onlineapp/",
+   "kind": "district",
    "postings": 3,
    "music": 0,
    "status": "ok"
@@ -1830,6 +1911,9 @@
   {
    "district": "Park County School District 1",
    "state": "WY",
+   "city": "Powell",
+   "url": "https://www.applitrack.com/park1/onlineapp/",
+   "kind": "district",
    "postings": 8,
    "music": 0,
    "status": "ok"
@@ -1837,6 +1921,9 @@
   {
    "district": "Park County School District 6",
    "state": "WY",
+   "city": "Cody",
+   "url": "https://www.applitrack.com/park6/onlineapp/",
+   "kind": "district",
    "postings": 10,
    "music": 0,
    "status": "ok"
@@ -1844,6 +1931,9 @@
   {
    "district": "Clark County School District",
    "state": "NV",
+   "city": "Las Vegas",
+   "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
+   "kind": "district",
    "postings": 213,
    "music": 2,
    "status": "ok"
@@ -1851,6 +1941,9 @@
   {
    "district": "Canyons School District",
    "state": "UT",
+   "city": "Sandy",
+   "url": "https://jobs.canyonsdistrict.org/hr/home.cfm",
+   "kind": "district",
    "postings": 26,
    "music": 0,
    "status": "ok"
@@ -1858,6 +1951,9 @@
   {
    "district": "Davis School District",
    "state": "UT",
+   "city": "Farmington",
+   "url": "https://dsdjobs.net/announcements",
+   "kind": "district",
    "postings": 90,
    "music": 0,
    "status": "ok"
@@ -1865,6 +1961,9 @@
   {
    "district": "Denver Public Schools",
    "state": "CO",
+   "city": "Denver",
+   "url": "https://dpsjobboard.dpsk12.org/en/sites/CX_1001/",
+   "kind": "district",
    "postings": 7,
    "music": 4,
    "status": "ok"
@@ -1872,6 +1971,9 @@
   {
    "district": "Boise School District",
    "state": "ID",
+   "city": "Boise",
+   "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
+   "kind": "district",
    "postings": 68,
    "music": 1,
    "status": "ok"
@@ -1879,6 +1981,9 @@
   {
    "district": "West Ada School District",
    "state": "ID",
+   "city": "Meridian",
+   "url": "https://jobs.redroverk12.com/org/wasd",
+   "kind": "district",
    "postings": 183,
    "music": 0,
    "status": "ok"
@@ -1886,6 +1991,9 @@
   {
    "district": "Albuquerque Public Schools",
    "state": "NM",
+   "city": "Albuquerque",
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
+   "kind": "district",
    "postings": 319,
    "music": 3,
    "status": "ok"
@@ -1893,6 +2001,9 @@
   {
    "district": "TMEA Job Vacancy Board (Texas)",
    "state": "TX",
+   "city": "",
+   "url": "https://www.tmea.org/jobs/search/",
+   "kind": "board",
    "postings": 53,
    "music": 44,
    "status": "ok"
@@ -1900,13 +2011,19 @@
   {
    "district": "FMEA Music Education Job Bank (Florida)",
    "state": "FL",
+   "city": "",
+   "url": "https://flmusiced.org/FLmusicApps/JobBank/",
+   "kind": "board",
    "postings": 18,
    "music": 18,
    "status": "ok"
   },
   {
-   "district": "SchoolSpring search (UT, NV, NM, CO, WY, ID)",
+   "district": "SchoolSpring (many smaller districts and charter schools in all six states)",
    "state": "All",
+   "city": "",
+   "url": "https://www.schoolspring.com/jobs?keyword=music",
+   "kind": "board",
    "postings": 110,
    "music": 13,
    "status": "ok"
