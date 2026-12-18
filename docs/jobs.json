@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-17T12:38+00:00",
+ "updated": "2026-12-18T12:37+00:00",
  "jobs": [
+  {
+   "id": "tmea:36624",
+   "title": "Band Director / General Music Teacher",
+   "district": "Austin Achieve Public Schools",
+   "state": "TX",
+   "location": "Austin, TX 78723",
+   "position_type": "MS / JH",
+   "date_posted": "2026-12-17",
+   "closing_date": "",
+   "description": "Band Director / General Music Teacher (MS / JH)",
+   "keywords": [
+    "band",
+    "music"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36624",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "tmea:36623",
+   "title": "Band Director, Head",
+   "district": "Rochelle",
+   "state": "TX",
+   "location": "Rochelle, TX 76872",
+   "position_type": "MS / JH / HS",
+   "date_posted": "2026-12-17",
+   "closing_date": "",
+   "description": "Band Director, Head (MS / JH / HS)",
+   "keywords": [
+    "band"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36623",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-18"
+  },
   {
    "id": "applitrack:thompson:14174",
    "title": "Elementary Music Teacher (part time 40%)",
@@ -729,6 +764,40 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "taleo:ccsd.taleo.net:433986",
+   "title": "2026-2027 Orchestra/Strings Teacher HS (Half-Time) - Moapa Valley HS",
+   "district": "Clark County School District",
+   "state": "NV",
+   "location": "2400 St. Joseph Street, Overton 89040",
+   "position_type": "",
+   "date_posted": "2026-11-13",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "orchestra",
+    "strings"
+   ],
+   "url": "https://ccsd.taleo.net/careersection/2/jobdetail.ftl?job=26000142&lang=en",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "taleo:ccsd.taleo.net:448814",
+   "title": "2026-2027 Orchestra/Strings Teacher HS - Sierra Vista HS",
+   "district": "Clark County School District",
+   "state": "NV",
+   "location": "8100 West Robindale Road, Las Vegas 89113",
+   "position_type": "",
+   "date_posted": "2026-11-13",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "orchestra",
+    "strings"
+   ],
+   "url": "https://ccsd.taleo.net/careersection/2/jobdetail.ftl?job=260003E0&lang=en",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "tmea:36590",
    "title": "Band Director, Assistant",
    "district": "Gunn Junior High - Arlington ISD",
@@ -1221,23 +1290,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "tmea:36562",
-   "title": "Choir Director, Head",
-   "district": "Mansfield ISD/Cross Timbers Intermediate School",
-   "state": "TX",
-   "location": "Arlington, TX 76001",
-   "position_type": "Elementary / MS",
-   "date_posted": "2026-10-16",
-   "closing_date": "",
-   "description": "Choir Director, Head (Elementary / MS)",
-   "keywords": [
-    "choir"
-   ],
-   "url": "https://www.tmea.org/jobs/search/?jid=36562",
-   "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "fmea:music-band-teacher-pathway-program-unlimited-instruction-10-14-2026",
    "title": "Music/Band Teacher Pathway Program",
    "district": "Unlimited Instruction",
@@ -1633,7 +1685,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 111,
+   "postings": 105,
    "music": 0,
    "status": "ok"
   },
@@ -1643,7 +1695,7 @@
    "city": "Salt Lake City",
    "url": "https://www.applitrack.com/graniteschools/onlineapp/",
    "kind": "district",
-   "postings": 45,
+   "postings": 49,
    "music": 1,
    "status": "ok"
   },
@@ -1653,7 +1705,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 166,
+   "postings": 161,
    "music": 1,
    "status": "ok"
   },
@@ -1673,7 +1725,7 @@
    "city": "Tooele",
    "url": "https://www.applitrack.com/tooele/onlineapp/",
    "kind": "district",
-   "postings": 78,
+   "postings": 79,
    "music": 0,
    "status": "ok"
   },
@@ -1683,7 +1735,7 @@
    "city": "Vernal",
    "url": "https://www.applitrack.com/uintah/onlineapp/",
    "kind": "district",
-   "postings": 17,
+   "postings": 18,
    "music": 0,
    "status": "ok"
   },
@@ -1703,7 +1755,7 @@
    "city": "Minden",
    "url": "https://www.applitrack.com/dcsd/onlineapp/",
    "kind": "district",
-   "postings": 30,
+   "postings": 26,
    "music": 0,
    "status": "ok"
   },
@@ -1713,7 +1765,7 @@
    "city": "Pahrump",
    "url": "https://www.applitrack.com/nye/onlineapp/",
    "kind": "district",
-   "postings": 38,
+   "postings": 41,
    "music": 0,
    "status": "ok"
   },
@@ -1723,7 +1775,7 @@
    "city": "Colorado Springs (Falcon)",
    "url": "https://www.applitrack.com/d49/onlineapp/",
    "kind": "district",
-   "postings": 65,
+   "postings": 64,
    "music": 0,
    "status": "ok"
   },
@@ -1733,7 +1785,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 86,
+   "postings": 84,
    "music": 1,
    "status": "ok"
   },
@@ -1763,7 +1815,7 @@
    "city": "Craig",
    "url": "https://www.applitrack.com/moffat/onlineapp/",
    "kind": "district",
-   "postings": 28,
+   "postings": 10,
    "music": 0,
    "status": "ok"
   },
@@ -1773,7 +1825,7 @@
    "city": "Pueblo West",
    "url": "https://www.applitrack.com/pueblo/onlineapp/",
    "kind": "district",
-   "postings": 48,
+   "postings": 49,
    "music": 0,
    "status": "ok"
   },
@@ -1783,7 +1835,7 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 49,
+   "postings": 52,
    "music": 1,
    "status": "ok"
   },
@@ -1803,7 +1855,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 47,
+   "postings": 51,
    "music": 1,
    "status": "ok"
   },
@@ -1823,7 +1875,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 17,
+   "postings": 20,
    "music": 0,
    "status": "ok"
   },
@@ -1863,7 +1915,7 @@
    "city": "Carlsbad",
    "url": "https://www.applitrack.com/ccsdnm/onlineapp/",
    "kind": "district",
-   "postings": 32,
+   "postings": 34,
    "music": 0,
    "status": "ok"
   },
@@ -1883,7 +1935,7 @@
    "city": "Rock Springs",
    "url": "https://www.applitrack.com/sweetwater/onlineapp/",
    "kind": "district",
-   "postings": 74,
+   "postings": 73,
    "music": 2,
    "status": "ok"
   },
@@ -1953,7 +2005,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 19,
+   "postings": 16,
    "music": 0,
    "status": "ok"
   },
@@ -1963,9 +2015,9 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 0,
-   "music": 0,
-   "status": "error: 502 Server Error: Bad Gateway for url: https://ccsd.taleo.net/careersection/rest/jobboard/searchjobs?lang=en&portal=10100010147"
+   "postings": 204,
+   "music": 2,
+   "status": "ok"
   },
   {
    "district": "Canyons School District",
@@ -1983,7 +2035,7 @@
    "city": "Farmington",
    "url": "https://dsdjobs.net/announcements",
    "kind": "district",
-   "postings": 83,
+   "postings": 84,
    "music": 0,
    "status": "ok"
   },
@@ -2003,7 +2055,7 @@
    "city": "Boise",
    "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
    "kind": "district",
-   "postings": 72,
+   "postings": 71,
    "music": 1,
    "status": "ok"
   },
@@ -2013,7 +2065,7 @@
    "city": "Meridian",
    "url": "https://jobs.redroverk12.com/org/wasd",
    "kind": "district",
-   "postings": 160,
+   "postings": 173,
    "music": 0,
    "status": "ok"
   },
@@ -2023,7 +2075,7 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 306,
+   "postings": 314,
    "music": 3,
    "status": "ok"
   },
@@ -2033,7 +2085,7 @@
    "city": "Ogden",
    "url": "https://wsd.schoolspring.com/",
    "kind": "district",
-   "postings": 118,
+   "postings": 116,
    "music": 1,
    "status": "ok"
   },
@@ -2043,7 +2095,7 @@
    "city": "Heber City",
    "url": "https://wasatch.edu/employment/",
    "kind": "district",
-   "postings": 26,
+   "postings": 24,
    "music": 0,
    "status": "ok"
   },
@@ -2063,8 +2115,8 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 53,
-   "music": 45,
+   "postings": 51,
+   "music": 46,
    "status": "ok"
   },
   {
@@ -2103,7 +2155,7 @@
    "city": "",
    "url": "https://www.generationschools.org/job-board",
    "kind": "board",
-   "postings": 14,
+   "postings": 16,
    "music": 0,
    "status": "ok"
   },
