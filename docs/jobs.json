@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T12:37+00:00",
+ "updated": "2026-12-19T12:31+00:00",
  "jobs": [
+  {
+   "id": "wspace:Albuquerque Public Schools:00071088",
+   "title": "Middle School Choir - 0.5Fte (John Adams)",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "John Adams Ms",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-12-18",
+   "closing_date": "",
+   "description": "Posting number 00071088",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "tmea:36628",
+   "title": "Elementary Music Teacher, Generalist",
+   "district": "Azle Christian School",
+   "state": "TX",
+   "location": "Azle, TX 76020",
+   "position_type": "Elementary",
+   "date_posted": "2026-12-18",
+   "closing_date": "",
+   "description": "Elementary Music Teacher, Generalist (Elementary)",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36628",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "tmea:36627",
+   "title": "Band Director, Head",
+   "district": "Alvarado ISD",
+   "state": "TX",
+   "location": "Alvarado, TX 76009",
+   "position_type": "HS",
+   "date_posted": "2026-12-18",
+   "closing_date": "",
+   "description": "Band Director, Head (HS)",
+   "keywords": [
+    "band"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36627",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-19"
+  },
   {
    "id": "tmea:36624",
    "title": "Band Director / General Music Teacher",
@@ -153,23 +203,6 @@
    ],
    "url": "https://www.tmea.org/jobs/search/?jid=36620",
    "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "applitrack:graniteschools:27349",
-   "title": ".5 Music Teacher - External Applicants only - ONE YEAR ONLY",
-   "district": "Granite School District",
-   "state": "UT",
-   "location": "Bonneville Jr. High",
-   "position_type": "Secondary Teaching/Fine Arts Teacher - Choir",
-   "date_posted": "2026-12-11",
-   "closing_date": "12/18/2026",
-   "description": "Please note that this posting closes at 3:00 pm on the date listed above. Bonneville Junior High School \u0096 Music Teacher (.5 FTE) One Year Only position Applicant must meet one of the following: have a Utah Professional Secondary teaching license; or, have an out-of-state\u2026",
-   "keywords": [
-    "choir",
-    "music"
-   ],
-   "url": "https://www.applitrack.com/graniteschools/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=27349&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
    "first_seen": "2026-12-15"
   },
   {
@@ -540,23 +573,6 @@
     "music"
    ],
    "url": "https://d11.tedk12.com/hire/ViewJob.aspx?JobID=1486",
-   "source": "SchoolSpring",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "schoolspring:6003536",
-   "title": "Summit High School Spring Musical Production Team",
-   "district": "Summit High School",
-   "state": "CO",
-   "location": "Breckenridge",
-   "position_type": "",
-   "date_posted": "2026-11-30",
-   "closing_date": "2026-12-18",
-   "description": "Summit High School \u2013 Spring Musical Production Team Production: Frozen the Musical Performance Dates: April 2\u20134 and April 9\u201311, 2027 Reports to: Spring Musical Producer / SHS Athletics and Activities / SHS Admin Plans, develops, and implements a high-quality musical theatre\u2026",
-   "keywords": [
-    "musical"
-   ],
-   "url": "https://summitsd.tedk12.com/hire/ViewJob.aspx?JobID=3447",
    "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   },
@@ -1685,7 +1701,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 105,
+   "postings": 101,
    "music": 0,
    "status": "ok"
   },
@@ -1695,8 +1711,8 @@
    "city": "Salt Lake City",
    "url": "https://www.applitrack.com/graniteschools/onlineapp/",
    "kind": "district",
-   "postings": 49,
-   "music": 1,
+   "postings": 57,
+   "music": 0,
    "status": "ok"
   },
   {
@@ -1705,7 +1721,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 161,
+   "postings": 151,
    "music": 1,
    "status": "ok"
   },
@@ -1715,7 +1731,7 @@
    "city": "Cedar City",
    "url": "https://www.applitrack.com/irondistrict/onlineapp/",
    "kind": "district",
-   "postings": 29,
+   "postings": 30,
    "music": 0,
    "status": "ok"
   },
@@ -1725,7 +1741,7 @@
    "city": "Tooele",
    "url": "https://www.applitrack.com/tooele/onlineapp/",
    "kind": "district",
-   "postings": 79,
+   "postings": 76,
    "music": 0,
    "status": "ok"
   },
@@ -1775,7 +1791,7 @@
    "city": "Colorado Springs (Falcon)",
    "url": "https://www.applitrack.com/d49/onlineapp/",
    "kind": "district",
-   "postings": 64,
+   "postings": 61,
    "music": 0,
    "status": "ok"
   },
@@ -1785,7 +1801,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 84,
+   "postings": 85,
    "music": 1,
    "status": "ok"
   },
@@ -1805,7 +1821,7 @@
    "city": "Thornton",
    "url": "https://www.applitrack.com/mapleton/onlineapp/",
    "kind": "district",
-   "postings": 9,
+   "postings": 10,
    "music": 0,
    "status": "ok"
   },
@@ -1835,7 +1851,7 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 52,
+   "postings": 58,
    "music": 1,
    "status": "ok"
   },
@@ -1885,7 +1901,7 @@
    "city": "Rathdrum",
    "url": "https://www.applitrack.com/lakeland272/onlineapp/",
    "kind": "district",
-   "postings": 29,
+   "postings": 30,
    "music": 0,
    "status": "ok"
   },
@@ -1905,7 +1921,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/d91/onlineapp/",
    "kind": "district",
-   "postings": 24,
+   "postings": 22,
    "music": 0,
    "status": "ok"
   },
@@ -2005,7 +2021,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 16,
+   "postings": 14,
    "music": 0,
    "status": "ok"
   },
@@ -2015,7 +2031,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 204,
+   "postings": 206,
    "music": 2,
    "status": "ok"
   },
@@ -2025,7 +2041,7 @@
    "city": "Sandy",
    "url": "https://jobs.canyonsdistrict.org/hr/home.cfm",
    "kind": "district",
-   "postings": 26,
+   "postings": 25,
    "music": 0,
    "status": "ok"
   },
@@ -2035,7 +2051,7 @@
    "city": "Farmington",
    "url": "https://dsdjobs.net/announcements",
    "kind": "district",
-   "postings": 84,
+   "postings": 79,
    "music": 0,
    "status": "ok"
   },
@@ -2055,7 +2071,7 @@
    "city": "Boise",
    "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
    "kind": "district",
-   "postings": 71,
+   "postings": 72,
    "music": 1,
    "status": "ok"
   },
@@ -2075,8 +2091,8 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 314,
-   "music": 3,
+   "postings": 297,
+   "music": 4,
    "status": "ok"
   },
   {
@@ -2085,7 +2101,7 @@
    "city": "Ogden",
    "url": "https://wsd.schoolspring.com/",
    "kind": "district",
-   "postings": 116,
+   "postings": 115,
    "music": 1,
    "status": "ok"
   },
@@ -2115,8 +2131,8 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 51,
-   "music": 46,
+   "postings": 55,
+   "music": 48,
    "status": "ok"
   },
   {
@@ -2135,8 +2151,8 @@
    "city": "",
    "url": "https://www.schoolspring.com/jobs?keyword=music",
    "kind": "board",
-   "postings": 110,
-   "music": 13,
+   "postings": 109,
+   "music": 12,
    "status": "ok"
   },
   {
