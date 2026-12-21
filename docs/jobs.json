@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-20T12:36+00:00",
+ "updated": "2026-12-21T12:46+00:00",
  "jobs": [
+  {
+   "id": "wspace:Albuquerque Public Schools:00071088",
+   "title": "Middle School Choir - 0.5Fte (John Adams)",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "John Adams Ms",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-12-18",
+   "closing_date": "",
+   "description": "Posting number 00071088",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
+   "first_seen": "2026-12-21"
+  },
   {
    "id": "tmea:36628",
    "title": "Elementary Music Teacher, Generalist",
@@ -511,6 +527,22 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "wspace:Albuquerque Public Schools:00065602",
+   "title": "Manager: Musical Instrument Repair Shop",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Fine Arts",
+   "position_type": "District Support / Department Based / 2025-2026",
+   "date_posted": "2026-11-30",
+   "closing_date": "01/03/2027 04:00 PM",
+   "description": "Posting number 00065602",
+   "keywords": [
+    "musical"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "tmea:36602",
    "title": "Choir Director, Head",
    "district": "Spring ISD/Twin Creeks MS",
@@ -799,6 +831,38 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "winocular:Boise School District:MUS-2728SY",
+   "title": "Music Teacher Hiring Pool",
+   "district": "Boise School District",
+   "state": "ID",
+   "location": "Various Sites",
+   "position_type": "Posting MUS-2728SY",
+   "date_posted": "2026-11-12",
+   "closing_date": "Open",
+   "description": "",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "wspace:Albuquerque Public Schools:00070819",
+   "title": "Middle School Choir Director - 0.4Fte",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Lyndon B. Johnson Ms",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-11-12",
+   "closing_date": "",
+   "description": "Posting number 00070819",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "oracle:CX_1001:84456",
    "title": "Teacher, Long Term Substitute, Music, Kindergarten-5Th Grade, Temporary",
    "district": "Denver Public Schools",
@@ -983,6 +1047,22 @@
    "url": "https://apply.dadeschools.net/job/Miami-MUSIC-%28K-12%29-TEACHER-FL-33109/1351034000/",
    "source": "FMEA Job Bank",
    "first_seen": "2026-12-15"
+  },
+  {
+   "id": "wspace:Albuquerque Public Schools:00070703",
+   "title": "Itinerant Elementary Music Teacher - 26/27Sy (San Antonito)",
+   "district": "Albuquerque Public Schools",
+   "state": "NM",
+   "location": "Fine Arts",
+   "position_type": "Certified / Fine Arts / 2026-2027",
+   "date_posted": "2026-10-26",
+   "closing_date": "",
+   "description": "Posting number 00070703",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain?Action=wsJobsMain",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "tmea:36571",
@@ -1363,57 +1443,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "fmea:elementary-music-teacher-dundee-elementary-academy-9-21-2026",
-   "title": "Elementary music teacher",
-   "district": "Dundee Elementary Academy",
-   "state": "FL",
-   "location": "Polk County",
-   "position_type": "General Music / Elementary",
-   "date_posted": "2026-09-21",
-   "closing_date": "",
-   "description": "General Music, grades: Elementary",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://flmusiced.org/FLmusicApps/JobBank/",
-   "source": "FMEA Job Bank",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "fmea:elementary-music-teacher-eastside-elementary-9-21-2026",
-   "title": "Elementary Music teacher",
-   "district": "Eastside Elementary",
-   "state": "FL",
-   "location": "Polk County",
-   "position_type": "General Music / Elementary",
-   "date_posted": "2026-09-21",
-   "closing_date": "",
-   "description": "General Music, grades: Elementary",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://flmusiced.org/FLmusicApps/JobBank/",
-   "source": "FMEA Job Bank",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "fmea:elementary-music-teacher-eagle-lake-elementary-9-21-2026",
-   "title": "Elementary Music teacher",
-   "district": "Eagle Lake Elementary",
-   "state": "FL",
-   "location": "Polk County",
-   "position_type": "General Music / Elementary",
-   "date_posted": "2026-09-21",
-   "closing_date": "",
-   "description": "General Music, grades: Elementary",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://flmusiced.org/FLmusicApps/JobBank/",
-   "source": "FMEA Job Bank",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "oracle:CX_1001:83555",
    "title": "Mariachi Tutor- Hourly, 3Rd-8Th Grade, Temporary",
    "district": "Denver Public Schools",
@@ -1546,23 +1575,6 @@
     "music"
    ],
    "url": "https://bloomfieldnm.tedk12.com/hire/ViewJob.aspx?JobID=3794",
-   "source": "SchoolSpring",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "schoolspring:5668428",
-   "title": "DYAD Elective Music Consultant AAL",
-   "district": "AAL",
-   "state": "CO",
-   "location": "Aurora",
-   "position_type": "",
-   "date_posted": "2026-04-24",
-   "closing_date": "",
-   "description": "Third Future Schools is a high-achieving and growing network of charter schools. The network\u2019s school in Aurora, CO , Academy of Advanced Learning , is seeking a DYAD Music Consultant to lead engaging elective classes for students. Third Future Schools will provide student\u2026",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://tfs.tedk12.com/hire/ViewJob.aspx?JobID=476",
    "source": "SchoolSpring",
    "first_seen": "2026-12-15"
   }
@@ -1791,7 +1803,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 51,
+   "postings": 53,
    "music": 1,
    "status": "ok"
   },
@@ -1811,7 +1823,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 20,
+   "postings": 18,
    "music": 0,
    "status": "ok"
   },
@@ -1961,9 +1973,9 @@
    "city": "Sandy",
    "url": "https://jobs.canyonsdistrict.org/hr/home.cfm",
    "kind": "district",
-   "postings": 0,
+   "postings": 25,
    "music": 0,
-   "status": "error: HTTPSConnectionPool(host='jobs.canyonsdistrict.org', port=443): Max retries exceeded with url: /hr/server_home.cfm?jf=0&cat=0&loc=0&jt=0&sEcho=1&iColumns=7&iDisplayStart=0&iDisplayLength=1000&sSearch=&iSortCol_0=4&sSortDir_0=desc&iSortingCols=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.canyonsdistrict.org', port=443) at 0x7f565d633980>, 'Connection to jobs.canyonsdistrict.org timed out. (connect timeout=40)'))"
+   "status": "ok"
   },
   {
    "district": "Davis School District",
@@ -1991,9 +2003,9 @@
    "city": "Boise",
    "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
    "kind": "district",
-   "postings": 0,
-   "music": 0,
-   "status": "error: HTTPSConnectionPool(host='jobs1.boiseschools.org', port=443): Max retries exceeded with url: /winocular/jobs/JobPost.exe (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs1.boiseschools.org', port=443) at 0x7f565d632f30>, 'Connection to jobs1.boiseschools.org timed out. (connect timeout=40)'))"
+   "postings": 72,
+   "music": 1,
+   "status": "ok"
   },
   {
    "district": "West Ada School District",
@@ -2011,9 +2023,9 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 0,
-   "music": 0,
-   "status": "error: HTTPSConnectionPool(host='hrd.aps.edu', port=443): Max retries exceeded with url: /workspace/wSpace.exe?Action=wsJobsMain&Action=wsJobsMain (Caused by ConnectTimeoutError(<HTTPSConnection(host='hrd.aps.edu', port=443) at 0x7f565d5b1880>, 'Connection to hrd.aps.edu timed out. (connect timeout=40)'))"
+   "postings": 296,
+   "music": 4,
+   "status": "ok"
   },
   {
    "district": "Weber School District",
@@ -2031,9 +2043,9 @@
    "city": "Heber City",
    "url": "https://wasatch.edu/employment/",
    "kind": "district",
-   "postings": 0,
+   "postings": 24,
    "music": 0,
-   "status": "error: 403 Client Error: Forbidden for url: https://ap1.erplinq.com/wasatch/search_rss.php"
+   "status": "ok"
   },
   {
    "district": "Wayne School District",
@@ -2061,8 +2073,8 @@
    "city": "",
    "url": "https://flmusiced.org/FLmusicApps/JobBank/",
    "kind": "board",
-   "postings": 17,
-   "music": 17,
+   "postings": 14,
+   "music": 14,
    "status": "ok"
   },
   {
@@ -2072,7 +2084,7 @@
    "url": "https://www.schoolspring.com/jobs?keyword=music",
    "kind": "board",
    "postings": 109,
-   "music": 12,
+   "music": 11,
    "status": "ok"
   },
   {
