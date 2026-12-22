@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-21T12:46+00:00",
+ "updated": "2026-12-22T12:42+00:00",
  "jobs": [
+  {
+   "id": "applitrack:irondistrict:2793",
+   "title": "Part Time Music Paraprofessional - Canyon View Middle School",
+   "district": "Iron County School District",
+   "state": "UT",
+   "location": "Canyon View Middle School",
+   "position_type": "Part-Time Para Professional/Paraprofessional - Instructional Assistant",
+   "date_posted": "2026-12-21",
+   "closing_date": "01/04/2027",
+   "description": "We want you to join our team! Come work for the Iron County School District in Cedar City, UT and help to make a difference in the lives of students and families in your community! Canyon View Middle School is seeking a Part Time Music Paraprofessional to work 21.5 hours per\u2026",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://www.applitrack.com/irondistrict/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=2793&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "taleo:ccsd.taleo.net:456696",
+   "title": "Music Teacher - Hummel John R ES",
+   "district": "Clark County School District",
+   "state": "NV",
+   "location": "9800 Placid Street, Las Vegas 89183",
+   "position_type": "",
+   "date_posted": "2026-12-21",
+   "closing_date": "",
+   "description": "",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://ccsd.taleo.net/careersection/2/jobdetail.ftl?job=260005MB&lang=en",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "tmea:36631",
+   "title": "Band Director / General Music Teacher",
+   "district": "Frank Liu Jr. Academy for Music and Arts",
+   "state": "TX",
+   "location": "Houston, TX 77011",
+   "position_type": "Elementary",
+   "date_posted": "2026-12-21",
+   "closing_date": "",
+   "description": "Band Director / General Music Teacher (Elementary)",
+   "keywords": [
+    "band",
+    "music"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36631",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "tmea:36632",
+   "title": "Elementary Music Teacher, Specialist",
+   "district": "Frank Liu Jr. Academy for Music and Arts",
+   "state": "TX",
+   "location": "Houston, TX 77011",
+   "position_type": "Elementary",
+   "date_posted": "2026-12-21",
+   "closing_date": "",
+   "description": "Elementary Music Teacher, Specialist (Elementary)",
+   "keywords": [
+    "music"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36632",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "tmea:36633",
+   "title": "Elementary Music Teacher, Suzuki Strings",
+   "district": "Frank Liu Jr. Academy for Music and Arts",
+   "state": "TX",
+   "location": "Houston, TX 77011",
+   "position_type": "Elementary",
+   "date_posted": "2026-12-21",
+   "closing_date": "",
+   "description": "Elementary Music Teacher, Suzuki Strings (Elementary)",
+   "keywords": [
+    "music",
+    "strings"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36633",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-22"
+  },
   {
    "id": "wspace:Albuquerque Public Schools:00071088",
    "title": "Middle School Choir - 0.5Fte (John Adams)",
@@ -1269,23 +1354,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "tmea:36563",
-   "title": "Mariachi Director",
-   "district": "Southside ISD- Matthey Middle School",
-   "state": "TX",
-   "location": "San Antonio, TX 78264",
-   "position_type": "MS / JH",
-   "date_posted": "2026-10-20",
-   "closing_date": "",
-   "description": "Mariachi Director (MS / JH)",
-   "keywords": [
-    "mariachi"
-   ],
-   "url": "https://www.tmea.org/jobs/search/?jid=36563",
-   "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "omea:74068765",
    "title": "Vocal Music (HS/MS Choir)",
    "district": "Bellefontaine City School",
@@ -1393,22 +1461,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "applitrack:greeley:16131",
-   "title": "Assistant Marching Band Director, Greeley West High School (Internal Only)",
-   "district": "Greeley-Evans School District 6",
-   "state": "CO",
-   "location": "District 6",
-   "position_type": "Athletics/Activities/High School Coaching",
-   "date_posted": "2026-10-07",
-   "closing_date": "",
-   "description": "Assistant Marching Band Director , Greeley West High School (Internal Only) Classification: Non-Exempt Date Posted: October 7, 2026 Salary: Salary placement on our Co-Curricular Salary schedule is dependent on the sport, club, organization or program and the employees'\u2026",
-   "keywords": [
-    "band"
-   ],
-   "url": "https://www.applitrack.com/greeley/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=16131&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "fmea:music-therapist-cathedral-arts-project-10-6-2026",
    "title": "Music Therapist",
    "district": "Cathedral Arts Project",
@@ -1422,23 +1474,6 @@
     "music"
    ],
    "url": "http://www.capkids.org",
-   "source": "FMEA Job Bank",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "fmea:band-teacher-woodland-middle-school-9-22-2026",
-   "title": "Band Teacher",
-   "district": "Woodland Middle School",
-   "state": "FL",
-   "location": "Sarasota County",
-   "position_type": "Band / Middle",
-   "date_posted": "2026-09-22",
-   "closing_date": "",
-   "description": "Band, grades: Middle",
-   "keywords": [
-    "band"
-   ],
-   "url": "https://www.sarasotacountyschools.net/o/woodland%20",
    "source": "FMEA Job Bank",
    "first_seen": "2026-12-15"
   },
@@ -1633,7 +1668,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 101,
+   "postings": 96,
    "music": 0,
    "status": "ok"
   },
@@ -1643,7 +1678,7 @@
    "city": "Salt Lake City",
    "url": "https://www.applitrack.com/graniteschools/onlineapp/",
    "kind": "district",
-   "postings": 57,
+   "postings": 60,
    "music": 0,
    "status": "ok"
   },
@@ -1653,7 +1688,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 151,
+   "postings": 152,
    "music": 1,
    "status": "ok"
   },
@@ -1663,8 +1698,8 @@
    "city": "Cedar City",
    "url": "https://www.applitrack.com/irondistrict/onlineapp/",
    "kind": "district",
-   "postings": 30,
-   "music": 0,
+   "postings": 28,
+   "music": 1,
    "status": "ok"
   },
   {
@@ -1703,7 +1738,7 @@
    "city": "Minden",
    "url": "https://www.applitrack.com/dcsd/onlineapp/",
    "kind": "district",
-   "postings": 26,
+   "postings": 28,
    "music": 0,
    "status": "ok"
   },
@@ -1723,7 +1758,7 @@
    "city": "Colorado Springs (Falcon)",
    "url": "https://www.applitrack.com/d49/onlineapp/",
    "kind": "district",
-   "postings": 61,
+   "postings": 62,
    "music": 0,
    "status": "ok"
   },
@@ -1733,8 +1768,8 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 85,
-   "music": 1,
+   "postings": 84,
+   "music": 0,
    "status": "ok"
   },
   {
@@ -1773,7 +1808,7 @@
    "city": "Pueblo West",
    "url": "https://www.applitrack.com/pueblo/onlineapp/",
    "kind": "district",
-   "postings": 49,
+   "postings": 46,
    "music": 0,
    "status": "ok"
   },
@@ -1783,7 +1818,7 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 58,
+   "postings": 59,
    "music": 1,
    "status": "ok"
   },
@@ -1803,7 +1838,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 53,
+   "postings": 54,
    "music": 1,
    "status": "ok"
   },
@@ -1823,7 +1858,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 18,
+   "postings": 16,
    "music": 0,
    "status": "ok"
   },
@@ -1833,7 +1868,7 @@
    "city": "Rathdrum",
    "url": "https://www.applitrack.com/lakeland272/onlineapp/",
    "kind": "district",
-   "postings": 30,
+   "postings": 31,
    "music": 0,
    "status": "ok"
   },
@@ -1863,7 +1898,7 @@
    "city": "Carlsbad",
    "url": "https://www.applitrack.com/ccsdnm/onlineapp/",
    "kind": "district",
-   "postings": 34,
+   "postings": 35,
    "music": 0,
    "status": "ok"
   },
@@ -1953,7 +1988,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 14,
+   "postings": 13,
    "music": 0,
    "status": "ok"
   },
@@ -1963,8 +1998,8 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 206,
-   "music": 2,
+   "postings": 207,
+   "music": 3,
    "status": "ok"
   },
   {
@@ -1973,7 +2008,7 @@
    "city": "Sandy",
    "url": "https://jobs.canyonsdistrict.org/hr/home.cfm",
    "kind": "district",
-   "postings": 25,
+   "postings": 22,
    "music": 0,
    "status": "ok"
   },
@@ -2023,7 +2058,7 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 296,
+   "postings": 295,
    "music": 4,
    "status": "ok"
   },
@@ -2043,7 +2078,7 @@
    "city": "Heber City",
    "url": "https://wasatch.edu/employment/",
    "kind": "district",
-   "postings": 24,
+   "postings": 25,
    "music": 0,
    "status": "ok"
   },
@@ -2063,8 +2098,8 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 55,
-   "music": 48,
+   "postings": 57,
+   "music": 50,
    "status": "ok"
   },
   {
@@ -2073,8 +2108,8 @@
    "city": "",
    "url": "https://flmusiced.org/FLmusicApps/JobBank/",
    "kind": "board",
-   "postings": 14,
-   "music": 14,
+   "postings": 13,
+   "music": 13,
    "status": "ok"
   },
   {
@@ -2103,7 +2138,7 @@
    "city": "",
    "url": "https://www.generationschools.org/job-board",
    "kind": "board",
-   "postings": 16,
+   "postings": 17,
    "music": 0,
    "status": "ok"
   },
