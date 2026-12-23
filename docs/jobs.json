@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-22T12:42+00:00",
+ "updated": "2026-12-23T12:43+00:00",
  "jobs": [
+  {
+   "id": "applitrack:graniteschools:27349",
+   "title": ".5 Music Teacher - External Applicants only - ONE YEAR ONLY",
+   "district": "Granite School District",
+   "state": "UT",
+   "location": "Bonneville Jr. High",
+   "position_type": "Secondary Teaching/Fine Arts Teacher - Choir",
+   "date_posted": "2026-12-22",
+   "closing_date": "01/04/2027",
+   "description": "Please note that this posting closes at 3:00 pm on the date listed above. Bonneville Junior High School \u0096 Music Teacher (.5 FTE) One Year Only position Applicant must meet one of the following: have a Utah Professional Secondary teaching license; or, have an out-of-state\u2026",
+   "keywords": [
+    "choir",
+    "music"
+   ],
+   "url": "https://www.applitrack.com/graniteschools/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=27349&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
+   "first_seen": "2026-12-23"
+  },
   {
    "id": "applitrack:irondistrict:2793",
    "title": "Part Time Music Paraprofessional - Canyon View Middle School",
@@ -1253,57 +1270,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "tmea:36567",
-   "title": "Private Instructor, Brass",
-   "district": "Midlothian ISD",
-   "state": "TX",
-   "location": "Midlothian, TX 76065",
-   "position_type": "MS / JH / HS",
-   "date_posted": "2026-10-21",
-   "closing_date": "",
-   "description": "Private Instructor, Brass (MS / JH / HS)",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://www.tmea.org/jobs/search/?jid=36567",
-   "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "tmea:36566",
-   "title": "Private Instructor, Brass",
-   "district": "Alief Taylor High School",
-   "state": "TX",
-   "location": "Houston, TX 77083",
-   "position_type": "HS",
-   "date_posted": "2026-10-21",
-   "closing_date": "",
-   "description": "Private Instructor, Brass (HS)",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://www.tmea.org/jobs/search/?jid=36566",
-   "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "tmea:36565",
-   "title": "Private Instructor, Woodwinds",
-   "district": "Alief Taylor High School",
-   "state": "TX",
-   "location": "Houston, TX 77083",
-   "position_type": "HS",
-   "date_posted": "2026-10-21",
-   "closing_date": "",
-   "description": "Private Instructor, Woodwinds (HS)",
-   "keywords": [
-    "music"
-   ],
-   "url": "https://www.tmea.org/jobs/search/?jid=36565",
-   "source": "TMEA job board",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "omea:74104203",
    "title": "LIS/LMS Music Teacher - Grades 5-8 Band and Stage Band - one year placement",
    "district": "Loveland City Schools",
@@ -1668,7 +1634,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 96,
+   "postings": 95,
    "music": 0,
    "status": "ok"
   },
@@ -1678,8 +1644,8 @@
    "city": "Salt Lake City",
    "url": "https://www.applitrack.com/graniteschools/onlineapp/",
    "kind": "district",
-   "postings": 60,
-   "music": 0,
+   "postings": 66,
+   "music": 1,
    "status": "ok"
   },
   {
@@ -1688,7 +1654,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 152,
+   "postings": 154,
    "music": 1,
    "status": "ok"
   },
@@ -1698,7 +1664,7 @@
    "city": "Cedar City",
    "url": "https://www.applitrack.com/irondistrict/onlineapp/",
    "kind": "district",
-   "postings": 28,
+   "postings": 27,
    "music": 1,
    "status": "ok"
   },
@@ -1738,7 +1704,7 @@
    "city": "Minden",
    "url": "https://www.applitrack.com/dcsd/onlineapp/",
    "kind": "district",
-   "postings": 28,
+   "postings": 30,
    "music": 0,
    "status": "ok"
   },
@@ -1768,7 +1734,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 84,
+   "postings": 80,
    "music": 0,
    "status": "ok"
   },
@@ -1838,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 54,
+   "postings": 56,
    "music": 1,
    "status": "ok"
   },
@@ -1998,7 +1964,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 207,
+   "postings": 205,
    "music": 3,
    "status": "ok"
   },
@@ -2098,8 +2064,8 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 57,
-   "music": 50,
+   "postings": 54,
+   "music": 47,
    "status": "ok"
   },
   {
@@ -2138,7 +2104,7 @@
    "city": "",
    "url": "https://www.generationschools.org/job-board",
    "kind": "board",
-   "postings": 17,
+   "postings": 18,
    "music": 0,
    "status": "ok"
   },
