@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:43+00:00",
+ "updated": "2026-12-24T12:43+00:00",
  "jobs": [
   {
    "id": "applitrack:graniteschools:27349",
@@ -1654,7 +1654,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 154,
+   "postings": 149,
    "music": 1,
    "status": "ok"
   },
@@ -1684,7 +1684,7 @@
    "city": "Vernal",
    "url": "https://www.applitrack.com/uintah/onlineapp/",
    "kind": "district",
-   "postings": 18,
+   "postings": 19,
    "music": 0,
    "status": "ok"
   },
@@ -1714,7 +1714,7 @@
    "city": "Pahrump",
    "url": "https://www.applitrack.com/nye/onlineapp/",
    "kind": "district",
-   "postings": 41,
+   "postings": 40,
    "music": 0,
    "status": "ok"
   },
@@ -1734,7 +1734,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 80,
+   "postings": 82,
    "music": 0,
    "status": "ok"
   },
@@ -1754,7 +1754,7 @@
    "city": "Thornton",
    "url": "https://www.applitrack.com/mapleton/onlineapp/",
    "kind": "district",
-   "postings": 10,
+   "postings": 9,
    "music": 0,
    "status": "ok"
   },
@@ -1804,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 56,
+   "postings": 55,
    "music": 1,
    "status": "ok"
   },
@@ -1954,7 +1954,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 13,
+   "postings": 12,
    "music": 0,
    "status": "ok"
   },
@@ -1974,7 +1974,7 @@
    "city": "Sandy",
    "url": "https://jobs.canyonsdistrict.org/hr/home.cfm",
    "kind": "district",
-   "postings": 22,
+   "postings": 23,
    "music": 0,
    "status": "ok"
   },
@@ -2024,7 +2024,7 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 295,
+   "postings": 297,
    "music": 4,
    "status": "ok"
   },
