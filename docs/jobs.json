@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:43+00:00",
+ "updated": "2026-12-25T12:35+00:00",
  "jobs": [
   {
    "id": "applitrack:graniteschools:27349",
@@ -1654,7 +1654,7 @@
    "city": "West Jordan",
    "url": "https://www.applitrack.com/jordandistrict/onlineapp/",
    "kind": "district",
-   "postings": 149,
+   "postings": 148,
    "music": 1,
    "status": "ok"
   },
@@ -1804,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 55,
+   "postings": 54,
    "music": 1,
    "status": "ok"
   },
@@ -1824,7 +1824,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 16,
+   "postings": 15,
    "music": 0,
    "status": "ok"
   },
