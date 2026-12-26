@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:35+00:00",
+ "updated": "2026-12-26T12:33+00:00",
  "jobs": [
   {
    "id": "applitrack:graniteschools:27349",
@@ -1804,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 54,
+   "postings": 53,
    "music": 1,
    "status": "ok"
   },
@@ -1954,7 +1954,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 12,
+   "postings": 6,
    "music": 0,
    "status": "ok"
   },
