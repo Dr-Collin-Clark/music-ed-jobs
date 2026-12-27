@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:33+00:00",
+ "updated": "2026-12-27T12:34+00:00",
  "jobs": [
   {
    "id": "applitrack:graniteschools:27349",
@@ -254,23 +254,6 @@
    ],
    "url": "https://www.vcsedu.org/",
    "source": "FMEA Job Bank",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "applitrack:brighton:10742",
-   "title": "Middle School Band and Orchestra Director - Middle School",
-   "district": "27J Schools",
-   "state": "CO",
-   "location": "Vikan Middle School",
-   "position_type": "Secondary Teaching & Certified School Positions",
-   "date_posted": "2026-12-14",
-   "closing_date": "12/26/2026",
-   "description": "27J Schools is seeking a teacher to inspire student love and ownership of learning. This is a full-time, or 1.0 FTE position. School Posting Information: Position Summary Vikan Middle School is seeking a passionate, student-centered Band and Orchestra Director to lead and\u2026",
-   "keywords": [
-    "band",
-    "orchestra"
-   ],
-   "url": "https://www.applitrack.com/brighton/onlineapp/JobPostings/view.asp?all=1&AppliTrackJobId=10742&AppliTrackLayoutMode=detail&AppliTrackViewPosting=1",
    "first_seen": "2026-12-15"
   },
   {
@@ -1804,8 +1787,8 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 53,
-   "music": 1,
+   "postings": 52,
+   "music": 0,
    "status": "ok"
   },
   {
