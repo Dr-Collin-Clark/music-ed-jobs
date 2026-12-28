@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-27T12:34+00:00",
+ "updated": "2026-12-28T12:45+00:00",
  "jobs": [
+  {
+   "id": "fmea:front-ensemble-assistant-percussion-instructor-jefferson-high-school-12-27-2026",
+   "title": "Front Ensemble/Assistant Percussion Instructor",
+   "district": "Jefferson High School",
+   "state": "FL",
+   "location": "Hillsborough County",
+   "position_type": "Percussion / K-12",
+   "date_posted": "2026-12-27",
+   "closing_date": "",
+   "description": "Percussion, grades: K-12",
+   "keywords": [
+    "percussion"
+   ],
+   "url": "https://tjhsmusicprogram.com/",
+   "source": "FMEA Job Bank",
+   "first_seen": "2026-12-28"
+  },
   {
    "id": "applitrack:graniteschools:27349",
    "title": ".5 Music Teacher - External Applicants only - ONE YEAR ONLY",
@@ -1767,7 +1784,7 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 59,
+   "postings": 57,
    "music": 1,
    "status": "ok"
   },
@@ -1787,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 52,
+   "postings": 50,
    "music": 0,
    "status": "ok"
   },
@@ -2057,8 +2074,8 @@
    "city": "",
    "url": "https://flmusiced.org/FLmusicApps/JobBank/",
    "kind": "board",
-   "postings": 13,
-   "music": 13,
+   "postings": 14,
+   "music": 14,
    "status": "ok"
   },
   {
