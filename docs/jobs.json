@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:45+00:00",
+ "updated": "2026-12-29T12:45+00:00",
  "jobs": [
   {
    "id": "fmea:front-ensemble-assistant-percussion-instructor-jefferson-high-school-12-27-2026",
@@ -1634,7 +1634,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 95,
+   "postings": 90,
    "music": 0,
    "status": "ok"
   },
@@ -1734,7 +1734,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 82,
+   "postings": 81,
    "music": 0,
    "status": "ok"
   },
@@ -1804,7 +1804,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 50,
+   "postings": 48,
    "music": 0,
    "status": "ok"
   },
@@ -1874,7 +1874,7 @@
    "city": "Evanston",
    "url": "https://www.applitrack.com/uinta/onlineapp/",
    "kind": "district",
-   "postings": 5,
+   "postings": 6,
    "music": 0,
    "status": "ok"
   },
@@ -1954,7 +1954,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 6,
+   "postings": 5,
    "music": 0,
    "status": "ok"
   },
@@ -1964,7 +1964,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 205,
+   "postings": 207,
    "music": 3,
    "status": "ok"
   },
