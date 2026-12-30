@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-29T12:45+00:00",
+ "updated": "2026-12-30T12:39+00:00",
  "jobs": [
+  {
+   "id": "tmea:36635",
+   "title": "Choir Director, Head",
+   "district": "DeSoto ISD",
+   "state": "TX",
+   "location": "Glenn Heights, TX 75154",
+   "position_type": "MS / JH",
+   "date_posted": "2026-12-29",
+   "closing_date": "",
+   "description": "Choir Director, Head (MS / JH)",
+   "keywords": [
+    "choir"
+   ],
+   "url": "https://www.tmea.org/jobs/search/?jid=36635",
+   "source": "TMEA job board",
+   "first_seen": "2026-12-30"
+  },
   {
    "id": "fmea:front-ensemble-assistant-percussion-instructor-jefferson-high-school-12-27-2026",
    "title": "Front Ensemble/Assistant Percussion Instructor",
@@ -1634,7 +1651,7 @@
    "city": "American Fork",
    "url": "https://www.applitrack.com/alpineschools/onlineapp/",
    "kind": "district",
-   "postings": 90,
+   "postings": 91,
    "music": 0,
    "status": "ok"
   },
@@ -1674,7 +1691,7 @@
    "city": "Tooele",
    "url": "https://www.applitrack.com/tooele/onlineapp/",
    "kind": "district",
-   "postings": 76,
+   "postings": 77,
    "music": 0,
    "status": "ok"
   },
@@ -1804,7 +1821,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 48,
+   "postings": 47,
    "music": 0,
    "status": "ok"
   },
@@ -1964,7 +1981,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 207,
+   "postings": 203,
    "music": 3,
    "status": "ok"
   },
@@ -2064,8 +2081,8 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 54,
-   "music": 47,
+   "postings": 55,
+   "music": 48,
    "status": "ok"
   },
   {
