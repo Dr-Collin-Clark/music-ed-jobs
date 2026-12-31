@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:39+00:00",
+ "updated": "2026-12-31T12:43+00:00",
  "jobs": [
   {
    "id": "tmea:36635",
@@ -1711,7 +1711,7 @@
    "city": "Moab",
    "url": "https://www.applitrack.com/grandschools/onlineapp/",
    "kind": "district",
-   "postings": 12,
+   "postings": 11,
    "music": 0,
    "status": "ok"
   },
@@ -1751,7 +1751,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 81,
+   "postings": 79,
    "music": 0,
    "status": "ok"
   },
@@ -1821,7 +1821,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 47,
+   "postings": 48,
    "music": 0,
    "status": "ok"
   },
@@ -1971,7 +1971,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 5,
+   "postings": 4,
    "music": 0,
    "status": "ok"
   },
@@ -1981,7 +1981,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 203,
+   "postings": 200,
    "music": 3,
    "status": "ok"
   },
@@ -2081,7 +2081,7 @@
    "city": "",
    "url": "https://www.tmea.org/jobs/search/",
    "kind": "board",
-   "postings": 55,
+   "postings": 56,
    "music": 48,
    "status": "ok"
   },
