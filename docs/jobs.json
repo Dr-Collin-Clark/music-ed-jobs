@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:43+00:00",
+ "updated": "2027-01-01T12:42+00:00",
  "jobs": [
   {
    "id": "tmea:36635",
@@ -1721,7 +1721,7 @@
    "city": "Minden",
    "url": "https://www.applitrack.com/dcsd/onlineapp/",
    "kind": "district",
-   "postings": 30,
+   "postings": 28,
    "music": 0,
    "status": "ok"
   },
@@ -1751,7 +1751,7 @@
    "city": "Greeley",
    "url": "https://www.applitrack.com/greeley/onlineapp/",
    "kind": "district",
-   "postings": 79,
+   "postings": 75,
    "music": 0,
    "status": "ok"
   },
@@ -1801,7 +1801,7 @@
    "city": "Loveland",
    "url": "https://www.applitrack.com/thompson/onlineapp/",
    "kind": "district",
-   "postings": 57,
+   "postings": 54,
    "music": 1,
    "status": "ok"
   },
@@ -1821,7 +1821,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 48,
+   "postings": 37,
    "music": 0,
    "status": "ok"
   },
@@ -1841,7 +1841,7 @@
    "city": "Idaho Falls",
    "url": "https://www.applitrack.com/bonneville/onlineapp/",
    "kind": "district",
-   "postings": 15,
+   "postings": 12,
    "music": 0,
    "status": "ok"
   },
@@ -1971,7 +1971,7 @@
    "city": "St. George",
    "url": "https://www.applitrack.com/washk12/onlineapp/?showinternal=false",
    "kind": "district",
-   "postings": 4,
+   "postings": 3,
    "music": 0,
    "status": "ok"
   },
@@ -1981,7 +1981,7 @@
    "city": "Las Vegas",
    "url": "https://ccsd.taleo.net/careersection/2/jobsearch.ftl?lang=en",
    "kind": "district",
-   "postings": 200,
+   "postings": 197,
    "music": 3,
    "status": "ok"
   },
@@ -2021,7 +2021,7 @@
    "city": "Boise",
    "url": "https://jobs1.boiseschools.org/winocular/jobs/JobPost.exe",
    "kind": "district",
-   "postings": 72,
+   "postings": 68,
    "music": 1,
    "status": "ok"
   },
@@ -2031,7 +2031,7 @@
    "city": "Meridian",
    "url": "https://jobs.redroverk12.com/org/wasd",
    "kind": "district",
-   "postings": 173,
+   "postings": 171,
    "music": 0,
    "status": "ok"
   },
@@ -2051,7 +2051,7 @@
    "city": "Ogden",
    "url": "https://wsd.schoolspring.com/",
    "kind": "district",
-   "postings": 115,
+   "postings": 114,
    "music": 1,
    "status": "ok"
   },
