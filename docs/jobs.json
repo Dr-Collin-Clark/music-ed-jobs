@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:42+00:00",
+ "updated": "2027-01-02T12:32+00:00",
  "jobs": [
   {
    "id": "tmea:36635",
@@ -1691,7 +1691,7 @@
    "city": "Tooele",
    "url": "https://www.applitrack.com/tooele/onlineapp/",
    "kind": "district",
-   "postings": 77,
+   "postings": 76,
    "music": 0,
    "status": "ok"
   },
@@ -1821,7 +1821,7 @@
    "city": "Brighton",
    "url": "https://www.applitrack.com/brighton/onlineapp/",
    "kind": "district",
-   "postings": 37,
+   "postings": 33,
    "music": 0,
    "status": "ok"
   },
@@ -2041,7 +2041,7 @@
    "city": "Albuquerque",
    "url": "https://hrd.aps.edu/workspace/wSpace.exe?Action=wsJobsMain",
    "kind": "district",
-   "postings": 297,
+   "postings": 291,
    "music": 4,
    "status": "ok"
   },
